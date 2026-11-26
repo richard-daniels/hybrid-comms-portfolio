@@ -42,3 +42,5 @@ The voice path runs through radio nodes, digital voice bridging and the SIP core
 | Backup and restore | A controlled restore followed by a functional check. |
 
 [Engineering portfolio](https://richard-daniels.github.io/hybrid-comms-portfolio/) · [GitHub profile](https://github.com/richard-daniels)
+
+[Network architecture and reference bill of materials](https://richard-daniels.github.io/hybrid-comms-portfolio/case-study.html)

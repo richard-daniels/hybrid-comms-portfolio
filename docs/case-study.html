@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Network Architecture and Equipment | Global Hybrid Communications Platform</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .table { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: .65rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <nav class="shell" aria-label="Main navigation">
+      <a class="brand" href="./"><span>RD</span> Engineering Portfolio</a>
+      <div class="nav-links"><a href="#architecture">Architecture</a><a href="#bom">Equipment</a><a href="#validation">Validation</a></div>
+    </nav>
+  </header>
+  <main class="shell" id="main">
+    <section class="project" id="architecture">
+      <p class="eyebrow">Global Hybrid Communications Platform</p>
+      <h1>Network architecture</h1>
+      <p>A logical reference design for linking amateur radio and SIP voice, receiving SDR data, and maintaining an alternate path through satellite WAN.</p>
+      <figure>
+        <a href="assets/architecture.png"><img src="assets/architecture.png" width="1073" height="327" alt="Open the full diagram showing radio, digital voice, SIP, WAN and external network domains"></a>
+        <figcaption>The voice path crosses the RF bridge and SIP core. SDR reception is a separate data path. The primary terrestrial WAN has a satellite backup.</figcaption>
+      </figure>
+      <ul>
+        <li><strong>Separate traffic by role.</strong> Isolate management, voice and RF services, telemetry, and guest access so each boundary can be tested on its own.</li>
+        <li><strong>Keep service interfaces explicit.</strong> Place digital voice translation at the RF-to-IP boundary and call control in the SIP core.</li>
+        <li><strong>Plan for transport loss.</strong> Use satellite as the alternate WAN and assess new and active voice sessions separately during failover and recovery.</li>
+      </ul>
+    </section>
+    <section class="project" id="bom">
+      <h2>Reference bill of materials</h2>
+      <p>Component roles and selection criteria for a comparable lab.</p>
+      <div class="table" role="region" aria-label="Reference bill of materials" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Role</th><th scope="col">Example equipment or software</th><th scope="col">Selection criterion</th></tr></thead>
+          <tbody>
+            <tr><td>Routing and segmentation</td><td>Dual-WAN gateway, managed switch, and access point</td><td>Support separate network segments and observable link health.</td></tr>
+            <tr><td>Primary and alternate WAN</td><td>Terrestrial broadband and a satellite terminal</td><td>Test failover, return to primary, and service behavior on both paths.</td></tr>
+            <tr><td>Voice services</td><td>Asterisk or equivalent SIP PBX, plus a test softphone</td><td>Check registration, call setup, and bidirectional audio.</td></tr>
+            <tr><td>RF and digital voice</td><td>Compatible radio, interface or hotspot, and digital voice bridge</td><td>Confirm mode compatibility and test each direction of the bridge.</td></tr>
+            <tr><td>Telemetry</td><td>Receive-only SDR and a small compute node</td><td>Check sample capture and decoding independently of the voice path.</td></tr>
+            <tr><td>Service hosting and recovery</td><td>Lab server or virtual machine and backup storage</td><td>Record dependencies and demonstrate recovery from a test backup.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="project" id="validation">
+      <h2>Satellite failover validation</h2>
+      <p>The project source reports WAN failover in the lab. A public test record is pending. A reproducible demonstration would document the baseline, loss of the primary link, time to restore a new call on satellite, effects on any active call, and recovery after returning to the primary route.</p>
+    </section>
+  </main>
+</body>
+</html>
