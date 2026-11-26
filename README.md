@@ -47,3 +47,5 @@ The voice path runs through radio nodes, digital voice bridging and the SIP core
 - [Reference bill of materials](https://richard-daniels.github.io/hybrid-comms-portfolio/case-study.html#bom)
 - [Satellite WAN failover test worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover)
 - [Annotated codeplug field map](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#codeplug)
+
+The logical diagram is adapted from the system overview. It shows terrestrial primary WAN and satellite failover. The separate test worksheet records the evidence needed to publish measured results.
