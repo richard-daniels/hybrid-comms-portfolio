@@ -48,18 +48,21 @@
       <p>Record the date and time zone, run number, call-attempt interval, and agreed pass criteria. Set elapsed time zero at the recorded primary-link interruption. Report routes by role and use one clock for gateway events and call observations.</p>
       <div class="table" role="region" aria-label="Failover evidence worksheet" tabindex="0">
         <table>
-          <thead><tr><th scope="col">Check</th><th scope="col">Measurement and evidence</th><th scope="col">Observed result</th></tr></thead>
+          <thead><tr><th scope="col">Check</th><th scope="col">Measurement and evidence</th><th scope="col">Proposed pass target</th><th scope="col">Observed result</th></tr></thead>
           <tbody>
-            <tr><td>Baseline</td><td>Confirm primary route in UniFi Network and complete a test call with two-way audio. Record route and call start.</td><td>April 2026 overview reports completed internal and external calls. Primary route and call timestamps were not recorded.</td></tr>
-            <tr><td>Failover</td><td>Subtract interruption time from the first confirmed satellite route event. Record both timestamps and the gateway event source.</td><td>Approximately 25 s reported in April 2026. Start and stop events are undocumented, so precise route-selection time remains unmeasured.</td></tr>
-            <tr><td>Active call</td><td>Record continued, degraded, or dropped. If audio returns, measure the time from loss of audio to restored two-way audio.</td><td>Awaiting active-call outcome and any audio-gap measurement.</td></tr>
-            <tr><td>New call</td><td>Subtract interruption time from the first confirmed two-way call over satellite. Record the attempt interval and the last failed attempt.</td><td>Awaiting a new-call recovery measurement.</td></tr>
-            <tr><td>Failback</td><td>Subtract primary-link restoration time from confirmed primary-route selection. Record what happens to an active call and whether a new call succeeds.</td><td>Awaiting route and call observations after restoration.</td></tr>
+            <tr><td>Baseline</td><td>Confirm primary route in UniFi Network and complete a test call with two-way audio. Record route and call start.</td><td>Two-way SIP audio on the primary WAN before starting every scored run.</td><td>April 2026 overview reports completed internal and external calls. Primary route and call timestamps were not recorded.</td></tr>
+            <tr><td>Failover</td><td>Subtract interruption time from the first confirmed satellite route event. Record both timestamps and the gateway event source.</td><td>Satellite route selected within 45 seconds of interruption.</td><td>Approximately 25 s reported in April 2026. Start and stop events are undocumented, so precise route-selection time remains unmeasured.</td></tr>
+            <tr><td>Active call</td><td>Record continued, degraded, or dropped. If audio returns, measure the time from loss of audio to restored two-way audio.</td><td>Call remains connected and any audio gap is 45 seconds or less.</td><td>Awaiting active-call outcome and any audio-gap measurement.</td></tr>
+            <tr><td>New call</td><td>Subtract interruption time from the first confirmed two-way call over satellite. Record the attempt interval and the last failed attempt.</td><td>First new call with two-way audio over satellite within 60 seconds of interruption.</td><td>Awaiting a new-call recovery measurement.</td></tr>
+            <tr><td>Failback</td><td>Subtract primary-link restoration time from confirmed primary-route selection. Record what happens to an active call and whether a new call succeeds.</td><td>Primary route selected within 120 seconds of link restoration, with a successful new two-way call. Record active-call impact separately.</td><td>Awaiting route and call observations after restoration.</td></tr>
           </tbody>
         </table>
       </div>
       <p>The April 2026 overview also reports average voice latency below 120 ms and packet loss below 1%. The active WAN and measurement window are undocumented.</p>
-      <p>Set a maximum route-recovery time, new-call recovery time, and failback time before the run. Specify the acceptable active-call result separately. Report one row per check for each run.</p>
+      <h2>Pass rate</h2>
+      <p>Run five complete cycles with new-call attempts every five seconds. A run passes when all five checks meet their targets. Any failed check fails the run. Missing evidence without a known failure leaves the run unscored.</p>
+      <p><strong>Proposed target:</strong> At least four of five fully scored runs pass (80%). Calculate the pass rate as passing runs ÷ fully scored runs × 100. Report check-level rates separately.</p>
+      <p><strong>Current result:</strong> The April 2026 overview reports an overall PASS. The run count and individual outcomes are undocumented, so a measured pass rate is unavailable. Confirm the primary WAN recovery hold-down fits the proposed failback target before the next run.</p>
     </section>
     <section class="project" id="codeplug">
       <h2>Annotated radio codeplug field map</h2>
