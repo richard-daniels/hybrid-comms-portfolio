@@ -49,3 +49,5 @@ The voice path runs through radio nodes, digital voice bridging and the SIP core
 - [Annotated codeplug field map](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#codeplug)
 
 The complete version 2.5 system overview replaces the earlier cropped diagram. It shows terrestrial primary WAN and satellite failover and includes the project’s April 2026 reported lab metrics. The separate test worksheet lists evidence to capture for a reproducible public test record.
+
+[Download the employer-facing engineering brief (PowerPoint)](https://richard-daniels.github.io/hybrid-comms-portfolio/hybrid-comms-employer-brief.pptx) for the logical diagram, reference BOM, and reported failover observation.
