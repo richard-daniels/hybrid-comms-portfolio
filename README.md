@@ -2,6 +2,10 @@
 
 **Reference architecture · Personal amateur radio and telecommunications testbed**
 
+**Rich Daniels**<br>
+IT | Network & Systems Integration Engineer | SATCOM | Secure Communications | RF<br>
+Made in El Segundo, CA
+
 ## Overview
 
 Asterisk, DVSwitch, and AllStarLink 3 (ASL3) run together on a cloud VPS. The Raspberry Pi 4B runs OpenMediaVault only, and the Raspberry Pi 5 is the dedicated ADS-B receiver.
