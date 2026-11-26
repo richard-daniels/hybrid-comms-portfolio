@@ -53,3 +53,7 @@ The complete version 2.5 system overview replaces the earlier cropped diagram. I
 [Download the employer-facing engineering brief (PowerPoint)](https://richard-daniels.github.io/hybrid-comms-portfolio/hybrid-comms-employer-brief.pptx) for the logical diagram, reference BOM, and reported failover observation.
 
 [Technical architecture and ADS-B operations](https://richard-daniels.github.io/hybrid-comms-portfolio/technical-reference.html) documents the voice and telemetry paths, example segmentation, and Ansible, Linux/RHEL, and Unix skills.
+
+The lab uses the Ubiquiti UniFi Network GUI and WLAN controller for routing, switching, wireless APs, VLANs, and WAN failover. The [failover worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover) defines the timing and evidence for each check.
+
+Banner icon sources: [Simple Icons](https://github.com/simple-icons/simple-icons) and [Lucide Terminal](https://lucide.dev/icons/terminal).
