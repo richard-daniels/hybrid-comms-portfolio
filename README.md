@@ -8,7 +8,7 @@ The platform explores how radio and digital voice networks can interoperate with
 
 ## Architecture
 
-![Five logical domains from RF and radio through voice bridging, SIP telephony and WAN transport to external networks](docs/assets/architecture.png)
+![Complete system overview with logical architecture, voice flow, test objectives, and reported lab results](docs/assets/architecture.png)
 
 | Domain | Role in the reference design |
 | --- | --- |
@@ -48,4 +48,4 @@ The voice path runs through radio nodes, digital voice bridging and the SIP core
 - [Satellite WAN failover test worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover)
 - [Annotated codeplug field map](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#codeplug)
 
-The logical diagram is adapted from the system overview. It shows terrestrial primary WAN and satellite failover. The separate test worksheet records the evidence needed to publish measured results.
+The complete version 2.5 system overview replaces the earlier cropped diagram. It shows terrestrial primary WAN and satellite failover and includes the project’s April 2026 reported lab metrics. The separate test worksheet lists evidence to capture for a reproducible public test record.
