@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technical Architecture Reference | Hybrid Communications</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.flow { margin: 1rem 0 1.5rem; padding: .8rem 1rem; border-left: .25rem solid var(--blue); color: var(--text); }
+table { width: 100%; border-collapse: collapse; }
+td, th { padding: .65rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+th { color: var(--gold); }
+.table { overflow-x: auto; }
+.path { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.path li { padding: .5rem .7rem; border: 1px solid var(--line); border-radius: .35rem; }
+.path li + li::before { content: "→ "; color: var(--blue); }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><nav class="shell" aria-label="Main navigation"><a class="brand" href="index.html"><span>RD</span> Engineering Portfolio</a><div class="nav-links"><a href="#paths">Signal paths</a><a href="#zones">Segmentation</a><a href="#operations">Operations</a></div></nav></header>
+<main id="main" class="shell">
+<section class="project" id="paths">
+<p class="eyebrow">Global Hybrid Communications Platform</p>
+<h1>Technical architecture reference</h1>
+<p>This schematic uses example IP ranges and role labels for an RF, voice, and telemetry lab. It can be shared with an employer or radio reviewer.</p>
+<h2>Signal and transport paths</h2>
+<div class="flow"><h3>Voice and RF</h3><ol class="path" aria-label="Radio to telephone voice path"><li>Radio</li><li>Hotspot</li><li>DVSwitch</li><li>AllStarLink</li><li>Asterisk</li><li>SIP trunk / PSTN</li></ol><p>SIP handles call signaling, and RTP carries IP audio.</p></div>
+<div class="flow"><h3>ADS-B telemetry</h3><ol class="path" aria-label="Receive-only ADS-B data path"><li>Antenna</li><li>ADS-B Exchange USB receiver</li><li>Raspberry Pi 5</li><li>Docker Ultrafeeder</li><li>Feeders and local views</li></ol><p>This receive-only workload runs independently of the voice bridge.</p></div>
+<p class="flow"><strong>WAN</strong> · Lab gateway → primary terrestrial WAN or satellite backup. On repeat tests, record route selection, impact on an existing call, time to a successful new call, and return to the primary route separately.</p>
+</section>
+<section class="project" id="zones">
+<h2>Segmentation and example addresses</h2>
+<div class="table" role="region" aria-label="Example network segments" tabindex="0"><table>
+<thead><tr><th scope="col">Boundary</th><th scope="col">Example range</th><th scope="col">Intended traffic</th></tr></thead>
+<tbody>
+<tr><td>Management</td><td><code>192.0.2.0/24</code></td><td>Approved administration and automation. Remote administration uses a restricted management boundary.</td></tr>
+<tr><td>Voice and RF bridge</td><td><code>198.51.100.0/24</code></td><td>Radio bridge and PBX signaling and media. External calls traverse the SIP service boundary.</td></tr>
+<tr><td>Telemetry</td><td><code>203.0.113.0/24</code></td><td>Receiver, local telemetry tooling, and outbound feeder connections.</td></tr>
+<tr><td>Guest and client access</td><td>Omitted</td><td>Internet access with management and service segments kept separate.</td></tr>
+</tbody></table></div>
+<p>Example IPv4 ranges are reserved for documentation by <a href="https://www.rfc-editor.org/info/rfc5737/">RFC 5737</a>.</p>
+</section>
+<section class="project" id="operations">
+<h2>Automation and telemetry operations</h2>
+<ul>
+<li><strong>Automation.</strong> Ansible for repeatable configuration, with Linux, including Red Hat Enterprise Linux (RHEL), and Unix represented as platform skills.</li>
+<li><strong>ADS-B distribution and views.</strong> Ultrafeeder, Plane Watch, adsb.fi, ADSBHub, Flightradar24, OpenSky, PlaneFinder, FlightAware PiAware, RadarVirtuel and AirNav Radar. SDRmap and SkyStats provide telemetry views. PostgreSQL supports SkyStats.</li>
+<li><strong>Monitoring.</strong> Dozzle shows ADS-B container logs and telemetry. Scheduled receiver health checks ping Healthchecks.io, which reports missed heartbeats through configured Discord, Telegram, GitHub Issues and email integrations.</li>
+<li><strong>Community and operating tools.</strong> Discord ADS-B forums and Telegram communities, including TinyGS. TinyGS is a separate satellite telemetry community. RF tools include BrandMeister, Groups.io, RadioID, RepeaterBook, TGIF, and the openSPOT4 Pro app on Mac and iOS. On iPhone, SharkRF Link supports openSPOT4 Pro access and RepeaterPhone supports AllStarLink access.</li>
+</ul>
+<p><a href="https://dozzle.dev/guide/what-is-dozzle">Dozzle documentation</a> · <a href="https://healthchecks.io/docs/">Healthchecks.io documentation</a></p>
+</section>
+</main>
+</body>
+</html>

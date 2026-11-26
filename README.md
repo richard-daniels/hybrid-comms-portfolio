@@ -51,3 +51,5 @@ The voice path runs through radio nodes, digital voice bridging and the SIP core
 The complete version 2.5 system overview replaces the earlier cropped diagram. It shows terrestrial primary WAN and satellite failover and includes the project’s April 2026 reported lab metrics. The separate test worksheet lists evidence to capture for a reproducible public test record.
 
 [Download the employer-facing engineering brief (PowerPoint)](https://richard-daniels.github.io/hybrid-comms-portfolio/hybrid-comms-employer-brief.pptx) for the logical diagram, reference BOM, and reported failover observation.
+
+[Technical architecture and ADS-B operations](https://richard-daniels.github.io/hybrid-comms-portfolio/technical-reference.html) documents the voice and telemetry paths, example segmentation, and Ansible, Linux/RHEL, and Unix skills.
