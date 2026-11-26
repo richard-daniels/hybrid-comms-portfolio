@@ -25,7 +25,7 @@ th { color: var(--gold); }
 <h1>Technical architecture reference</h1>
 <p>This schematic uses example IP ranges and role labels for an RF, voice, and telemetry lab. It can be shared with an employer or radio reviewer.</p>
 <h2>Signal and transport paths</h2>
-<div class="flow"><h3>Voice and RF</h3><ol class="path" aria-label="Radio to telephone voice path"><li>Radio</li><li>Hotspot</li><li>DVSwitch</li><li>AllStarLink</li><li>Asterisk</li><li>SIP trunk / PSTN</li></ol><p>SIP handles call signaling, and RTP carries IP audio.</p></div>
+<div class="flow"><h3>Voice and RF</h3><ol class="path" aria-label="Radio to telephone voice path"><li>Radio</li><li>Hotspot</li><li>DVSwitch</li><li>AllStarLink</li><li>Asterisk</li><li>SIP trunk / PSTN</li></ol><p>Asterisk, DVSwitch, and AllStarLink 3 (ASL3) run together on a cloud VPS. SIP handles call signaling, and RTP carries IP audio.</p></div>
 <div class="flow"><h3>ADS-B telemetry</h3><ol class="path" aria-label="Receive-only ADS-B data path"><li>Antenna</li><li>ADS-B Exchange USB receiver</li><li>Raspberry Pi 5</li><li>Docker Ultrafeeder</li><li>Feeders and local views</li></ol><p>This receive-only workload runs independently of the voice bridge.</p></div>
 <p class="flow"><strong>WAN</strong> · Lab gateway → primary terrestrial WAN or satellite backup. On repeat tests, record route selection, impact on an existing call, time to a successful new call, and return to the primary route separately.</p>
 </section>

@@ -50,7 +50,7 @@
         <table>
           <thead><tr><th scope="col">Check</th><th scope="col">Measurement and evidence</th><th scope="col">Observed result</th></tr></thead>
           <tbody>
-            <tr><td>Baseline</td><td>Confirm primary route in UniFi Network and complete a test call with two-way audio. Record route and call start.</td><td>Awaiting a dated baseline run.</td></tr>
+            <tr><td>Baseline</td><td>Confirm primary route in UniFi Network and complete a test call with two-way audio. Record route and call start.</td><td>April 2026 overview reports completed internal and external calls. Primary route and call timestamps were not recorded.</td></tr>
             <tr><td>Failover</td><td>Subtract interruption time from the first confirmed satellite route event. Record both timestamps and the gateway event source.</td><td>Approximately 25 s reported in April 2026. Start and stop events are undocumented, so precise route-selection time remains unmeasured.</td></tr>
             <tr><td>Active call</td><td>Record continued, degraded, or dropped. If audio returns, measure the time from loss of audio to restored two-way audio.</td><td>Awaiting active-call outcome and any audio-gap measurement.</td></tr>
             <tr><td>New call</td><td>Subtract interruption time from the first confirmed two-way call over satellite. Record the attempt interval and the last failed attempt.</td><td>Awaiting a new-call recovery measurement.</td></tr>
@@ -58,6 +58,7 @@
           </tbody>
         </table>
       </div>
+      <p>The April 2026 overview also reports average voice latency below 120 ms and packet loss below 1%. The active WAN and measurement window are undocumented.</p>
       <p>Set a maximum route-recovery time, new-call recovery time, and failback time before the run. Specify the acceptable active-call result separately. Report one row per check for each run.</p>
     </section>
     <section class="project" id="codeplug">

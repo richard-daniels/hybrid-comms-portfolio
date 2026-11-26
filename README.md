@@ -4,6 +4,8 @@
 
 ## Overview
 
+Asterisk, DVSwitch, and AllStarLink 3 (ASL3) run together on a cloud VPS. The Raspberry Pi 4B runs OpenMediaVault only, and the Raspberry Pi 5 is the dedicated ADS-B receiver.
+
 The platform explores how radio and digital voice networks can interoperate with SIP telephony over resilient IP transport. It also illustrates where SDR workloads, remote access and cloud services fit in the broader design.
 
 ## Architecture

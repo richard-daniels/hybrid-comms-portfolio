@@ -47,10 +47,10 @@
           <tbody>
             <tr><td>Routing and segmentation</td><td>Dual-WAN gateway, managed switch, and access point</td><td>Support separate network segments and observable link health.</td></tr>
             <tr><td>Primary and alternate WAN</td><td>Terrestrial broadband and a satellite terminal</td><td>Test failover, return to primary, and service behavior on both paths.</td></tr>
-            <tr><td>Voice services</td><td>Asterisk or equivalent SIP PBX, plus a test softphone</td><td>Check registration, call setup, and bidirectional audio.</td></tr>
+            <tr><td>Voice services</td><td>Asterisk SIP PBX, DVSwitch and ASL3 on a cloud VPS, with a test softphone</td><td>Check registration, call setup, and bidirectional audio.</td></tr>
             <tr><td>RF and digital voice</td><td>Compatible radio, interface or hotspot, and digital voice bridge</td><td>Confirm mode compatibility and test each direction of the bridge.</td></tr>
-            <tr><td>Telemetry</td><td>Receive-only SDR and a small compute node</td><td>Check sample capture and decoding independently of the voice path.</td></tr>
-            <tr><td>Service hosting and recovery</td><td>Lab server or virtual machine and backup storage</td><td>Record dependencies and demonstrate recovery from a test backup.</td></tr>
+            <tr><td>Telemetry</td><td>Raspberry Pi 5 and a receive-only ADS-B USB receiver</td><td>Check sample capture and decoding independently of the voice path.</td></tr>
+            <tr><td>Service hosting and recovery</td><td>Cloud VPS and Raspberry Pi 4B for OpenMediaVault storage</td><td>Record dependencies and demonstrate recovery from a test backup.</td></tr>
           </tbody>
         </table>
       </div>
