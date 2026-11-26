@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab Artifacts | Global Hybrid Communications Platform</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .table { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: .65rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <nav class="shell" aria-label="Main navigation">
+      <a class="brand" href="./"><span>RD</span> Engineering Portfolio</a>
+      <div class="nav-links">
+        <a href="case-study.html#architecture">Architecture</a>
+        <a href="case-study.html#bom">Reference BOM</a>
+        <a href="#failover">Failover test</a>
+        <a href="#codeplug">Codeplug field map</a>
+      </div>
+    </nav>
+  </header>
+  <main class="shell" id="main">
+    <section class="project" id="failover">
+      <p class="eyebrow">Global Hybrid Communications Platform</p>
+      <h1>Satellite WAN failover test</h1>
+      <p><strong>Status:</strong> Test worksheet. The project overview reports lab failover. Measurements for this procedure are pending public documentation.</p>
+      <h2>Prerequisites</h2>
+      <ul>
+        <li>Use an isolated lab with a primary terrestrial link, a satellite backup, and two authorized test SIP endpoints.</li>
+        <li>Confirm that each WAN can independently reach the test service. Synchronize the test clocks and agree on acceptable recovery time and call behavior before the run.</li>
+        <li>Use an approved interruption method for the primary link and confirm how to restore it before starting.</li>
+      </ul>
+      <h2>Procedure and expected behavior</h2>
+      <ol>
+        <li>On the primary WAN, place a baseline call and confirm bidirectional audio. Keep one test call active and record its start time.</li>
+        <li>Interrupt the primary link and mark the time. Observe the selected WAN and whether the active call continues, loses audio, or drops.</li>
+        <li>On satellite, try a new SIP call at a fixed interval. Record the first confirmed bidirectional call and the elapsed time from interruption. Record registration recovery separately if registration is required.</li>
+        <li>Restore the primary link. Observe failback according to the lab policy and check both active-call impact and a new call with bidirectional audio.</li>
+        <li>If neither route restores service, end the run, restore normal link settings, and confirm baseline reachability before retrying.</li>
+      </ol>
+      <h2>Evidence to capture</h2>
+      <p>Record the test date, run number, test interval, and pass criteria. Use relative times and report routes by role.</p>
+      <div class="table" role="region" aria-label="Failover evidence worksheet" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Check</th><th scope="col">Evidence</th><th scope="col">Observed result</th></tr></thead>
+          <tbody>
+            <tr><td>Baseline</td><td>Primary route selected and bidirectional audio confirmed</td><td>Pending</td></tr>
+            <tr><td>Failover</td><td>Time from interruption to satellite selection</td><td>Pending</td></tr>
+            <tr><td>Active call</td><td>Continued, degraded, or dropped, with any audio gap</td><td>Pending</td></tr>
+            <tr><td>New call</td><td>Time to first successful bidirectional call over satellite</td><td>Pending</td></tr>
+            <tr><td>Failback</td><td>Time to primary selection and outcome of active and new calls</td><td>Pending</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="project" id="codeplug">
+      <h2>Annotated radio codeplug field map</h2>
+      <p>A codeplug stores a radio’s channel and zone configuration. These fictional rows illustrate how to document channel intent and review transmit settings. Frequency fields are blank.</p>
+      <div class="table" role="region" aria-label="Example codeplug field map" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Zone</th><th scope="col">Channel label</th><th scope="col">Mode</th><th scope="col">RX frequency</th><th scope="col">TX frequency</th><th scope="col">Review note</th></tr></thead>
+          <tbody>
+            <tr><td>Demo monitoring</td><td>DEMO-RX</td><td>Analog FM</td><td aria-label="Blank"></td><td aria-label="Blank"></td><td>Check receive-only intent and confirm transmit inhibit in the programming software.</td></tr>
+            <tr><td>Demo digital</td><td>DEMO-DIGITAL</td><td>DMR</td><td aria-label="Blank"></td><td aria-label="Blank"></td><td>Review the contact alias, color code, time slot, and RX group together. Values are omitted.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Before programming a radio, check zone membership, channel labels, mode, intended transmit behavior, and device compatibility. Record the revision and review date.</p>
+    </section>
+  </main>
+</body>
+</html>

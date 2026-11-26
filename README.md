@@ -43,4 +43,7 @@ The voice path runs through radio nodes, digital voice bridging and the SIP core
 
 [Engineering portfolio](https://richard-daniels.github.io/hybrid-comms-portfolio/) · [GitHub profile](https://github.com/richard-daniels)
 
-[Network architecture and reference bill of materials](https://richard-daniels.github.io/hybrid-comms-portfolio/case-study.html)
+- [Logical network architecture](https://richard-daniels.github.io/hybrid-comms-portfolio/case-study.html#architecture)
+- [Reference bill of materials](https://richard-daniels.github.io/hybrid-comms-portfolio/case-study.html#bom)
+- [Satellite WAN failover test worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover)
+- [Annotated codeplug field map](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#codeplug)
