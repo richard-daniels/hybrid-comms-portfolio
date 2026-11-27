@@ -4,7 +4,7 @@
 
 **Rich Daniels**<br>
 IT | Network & Systems Integration Engineer | SATCOM | Secure Communications | RF<br>
-Made in El Segundo, CA
+Developed in El Segundo, CA
 
 ## Overview
 
