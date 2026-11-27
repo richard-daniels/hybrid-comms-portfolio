@@ -1,0 +1,20 @@
+; Teaching excerpt. Transport, provider matching, auth and AoRs are intentionally omitted.
+; Add lab-only authentication and contact settings before testing registration.
+
+[demo-provider]
+type=endpoint
+context=portfolio-inbound
+disallow=all
+allow=ulaw
+
+[portfolio-phone](!)
+type=endpoint
+context=portfolio-internal
+disallow=all
+allow=ulaw
+direct_media=no
+
+[demo-yealink](portfolio-phone)
+[demo-linphone-mac](portfolio-phone)
+[demo-linphone-windows](portfolio-phone)
+[demo-linphone-ios](portfolio-phone)

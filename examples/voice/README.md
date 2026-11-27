@@ -18,3 +18,5 @@ For bridge validation, check the two sides independently before joining them: AS
 Start by confirming SIP audio in both directions. Then check bridge format, direction, and audio in each direction with an approved lab source. Record whether the issue is signaling, the audio path, or the bridge. No public node, trunk, radio transmit settings, or credentials are included.
 
 References: [ASL3 configuration structure](https://allstarlink.github.io/config/config-structure/), [ASL3 template inheritance](https://allstarlink.github.io/adv-topics/conftmpl/), and [DVSwitch Analog Bridge source](https://github.com/DVSwitch/Analog_Bridge).
+
+[See the two-DID lab](two-did/) for desktop and mobile Linphone endpoints, Yealink, four-digit extensions, voicemail, and a separate operator patch test matrix.

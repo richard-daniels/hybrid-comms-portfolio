@@ -1,0 +1,32 @@
+; Replace the two symbolic DID labels only in an isolated lab test copy.
+; No inbound or internal route reaches a radio transmit context.
+
+[portfolio-inbound]
+exten => DID_US_EXAMPLE,1,Goto(portfolio-ring,4101,1)
+exten => DID_CA_EXAMPLE,1,Goto(portfolio-ring,4190,1)
+
+[portfolio-internal]
+exten => 4101,1,Goto(portfolio-ring,4101,1)
+exten => 4102,1,Goto(portfolio-ring,4102,1)
+exten => 4103,1,Goto(portfolio-ring,4103,1)
+exten => 4104,1,Goto(portfolio-ring,4104,1)
+
+[portfolio-ring]
+exten => 4101,1,Gosub(portfolio-single,s,1(demo-yealink,4101))
+ same => n,Hangup()
+exten => 4102,1,Gosub(portfolio-single,s,1(demo-linphone-mac,4102))
+ same => n,Hangup()
+exten => 4103,1,Gosub(portfolio-single,s,1(demo-linphone-windows,4103))
+ same => n,Hangup()
+exten => 4104,1,Gosub(portfolio-single,s,1(demo-linphone-ios,4104))
+ same => n,Hangup()
+exten => 4190,1,Dial(PJSIP/demo-linphone-mac&PJSIP/demo-linphone-windows&PJSIP/demo-linphone-ios,20)
+ same => n,GotoIf($["${DIALSTATUS}" = "ANSWER"]?done)
+ same => n,VoiceMail(4102@portfolio-mail,u)
+ same => n(done),Hangup()
+
+[portfolio-single]
+exten => s,1,Dial(PJSIP/${ARG1},20)
+ same => n,GotoIf($["${DIALSTATUS}" = "ANSWER"]?done)
+ same => n,VoiceMail(${ARG2}@portfolio-mail,u)
+ same => n(done),Return()
