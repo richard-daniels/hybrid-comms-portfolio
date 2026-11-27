@@ -1,0 +1,8 @@
+; Annotated excerpt. Transport, authentication and contact details are omitted.
+
+[demo-sip]
+type=endpoint
+context=portfolio-echo
+disallow=all
+allow=ulaw
+; auth and aors are assigned separately in the lab environment.

@@ -1,0 +1,2 @@
+Zone,Channel label,Mode,Receive frequency,Transmit frequency,Color code,Time slot,Contact alias,RX group,Talkgroup ID,Review note
+Demo DMR,DMR-DEMO,DMR,,,,,,,,Check the contact alias and RX group against the approved lab setup

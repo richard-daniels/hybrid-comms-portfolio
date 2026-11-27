@@ -63,3 +63,7 @@ The complete version 2.5 system overview replaces the earlier cropped diagram. I
 The lab uses the Ubiquiti UniFi Network GUI and WLAN controller for routing, switching, wireless APs, VLANs, and WAN failover. The [failover worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover) defines the timing and evidence for each check.
 
 Banner icon sources: [Simple Icons](https://github.com/simple-icons/simple-icons) and [Lucide Terminal](https://lucide.dev/icons/terminal).
+
+## Runnable examples and configuration worksheets
+
+[Browse the public lab examples](examples/) for the Ansible idempotence demo, checksum-verified fixture restore, annotated ASL3/Asterisk/DVSwitch excerpts, and radio codeplug planning worksheets.

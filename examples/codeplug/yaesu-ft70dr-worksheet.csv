@@ -1,0 +1,3 @@
+Memory label,Mode,Receive frequency,Transmit frequency,Repeater shift,Offset,Tone mode,Tone value,Review note
+FM-DEMO,Analog FM,,,,,,,Verify shift and tone only when required for the selected lab channel
+C4FM-DEMO,Digital C4FM,,,,,,,Verify the intended digital mode and receive behavior

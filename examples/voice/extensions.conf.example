@@ -1,0 +1,6 @@
+; Local echo path in the fictional test context. No trunk or RF routes.
+
+[portfolio-echo]
+exten => 600,1,Answer()
+ same => n,Echo()
+ same => n,Hangup()

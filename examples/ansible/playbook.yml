@@ -1,0 +1,32 @@
+---
+- name: Stage a synthetic status page
+  hosts: demo
+  gather_facts: false
+  tasks:
+    - name: Check the supplied sandbox path
+      ansible.builtin.assert:
+        that:
+          - demo_root is defined
+          - demo_root is match('^/[^\n]+/site$')
+
+    - name: Create the demo document root
+      ansible.builtin.file:
+        path: "{{ demo_root }}"
+        state: directory
+        mode: "0755"
+
+    - name: Install a static health response
+      ansible.builtin.copy:
+        dest: "{{ demo_root }}/index.html"
+        content: "<!doctype html><title>Demo health</title><p>status: ok</p>\n"
+        mode: "0644"
+
+    - name: Read the staged response
+      ansible.builtin.slurp:
+        src: "{{ demo_root }}/index.html"
+      register: staged_response
+
+    - name: Verify synthetic service status
+      ansible.builtin.assert:
+        that:
+          - "(staged_response.content | b64decode) is search('status: ok')"

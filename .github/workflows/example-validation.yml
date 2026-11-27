@@ -1,0 +1,26 @@
+name: Validate portfolio examples
+on:
+  push:
+    paths: ['examples/**', '.github/workflows/example-validation.yml']
+  pull_request:
+    paths: ['examples/**', '.github/workflows/example-validation.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install Ansible in an isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/portfolio-venv"
+          "$RUNNER_TEMP/portfolio-venv/bin/pip" install 'ansible-core>=2.19,<2.20'
+          echo "$RUNNER_TEMP/portfolio-venv/bin" >> "$GITHUB_PATH"
+      - name: Check syntax and verify idempotence
+        run: sh examples/ansible/verify.sh
+      - name: Verify fixture restore
+        run: python3 examples/backup-restore/verify.py

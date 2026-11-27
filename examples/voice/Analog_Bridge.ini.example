@@ -1,0 +1,12 @@
+; Field map for DVSwitch Analog Bridge. Commented placeholders are intentional.
+
+[USRP]
+; address = <LOCAL-LAB-PEER>
+; txPort = <PEER-RECEIVE-PORT>
+; rxPort = <LOCAL-RECEIVE-PORT>
+
+[AMBE_AUDIO]
+; address = <LOCAL-DIGITAL-PEER>
+; txPort = <PEER-RECEIVE-PORT>
+; rxPort = <LOCAL-RECEIVE-PORT>
+; Verify the mode and the two port directions from the local software version.

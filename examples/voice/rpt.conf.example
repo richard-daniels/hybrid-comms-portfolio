@@ -1,0 +1,11 @@
+; ASL3 teaching excerpt. Node number, channel driver and link details are omitted.
+; The template label is fictional and demonstrates stanza inheritance.
+
+[node-demo](!)
+accountcode=RADIO-LAB
+
+; The ASL3 node stanza has a numeric name and inherits the template.
+; [<AUTHORIZED-NODE-NUMBER>](node-demo)
+; accountcode=RADIO-LAB-TEST
+
+; Node directory entries, RF hardware, registration and DTMF mappings are omitted.

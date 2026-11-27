@@ -1,0 +1,1 @@
+This file is generated demonstration data for the restore validation.
