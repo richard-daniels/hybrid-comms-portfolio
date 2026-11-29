@@ -5,10 +5,10 @@ These independent examples use fictional endpoints and extension numbers. The te
 | Path | Example flow |
 | --- | --- |
 | U.S. inbound DID | SIP provider → Asterisk inbound context → 4101 Yealink → mailbox 4101 if unanswered |
-| Canada inbound DID | SIP provider → Asterisk inbound context → parallel Linphone endpoints 4102 (MacBook Pro), 4103 (HP Windows 11), and 4104 (iPhone 14) → shared mailbox 4102 if unanswered |
+| Canada inbound DID | SIP provider → Asterisk inbound context → parallel Zoiper endpoints 4102 (MacBook Pro), 4103 (HP Windows 11), and 4104 (iPhone 14) → shared mailbox 4102 if unanswered |
 | Internal calls | Registered endpoints dial 4101–4104 by number. Each has its own example mailbox. |
 | Operator radio patch | An authorized operator selects a lab voice-to-radio or radio-to-voice patch separately. The conceptual path is authorized SIP endpoint ↔ Asterisk / ASL3 ↔ DVSwitch ↔ selected digital voice connector ↔ openSPOT4 Pro ↔ compatible radio. The reverse direction is tested independently. |
-| Cellular PTT | iPhone 14 with RepeaterPhone → cellular data → an authorized ASL3/AllStarLink node selected from the global node directory. This path is separate from Linphone SIP calls and from using a phone hotspot as openSPOT internet access. |
+| Cellular PTT | iPhone 14 with RepeaterPhone → cellular data → an authorized ASL3/AllStarLink node selected from the global node directory. This path is separate from Zoiper SIP calls and from using a phone hotspot as openSPOT internet access. |
 
 The AnyTone DMR and Yaesu FT-70DR C4FM paths have separate test cases. The FT-70DR also supports analog FM. Treat the analog path as a separate approved RF interface test. The openSPOT4 Pro example here covers digital modes.
 
@@ -23,7 +23,7 @@ The inbound context matches two explicit placeholder DIDs and reaches only the p
 | Test | Expected result |
 | --- | --- |
 | U.S. DID | Yealink rings. If unanswered, mailbox 4101 receives the message. |
-| Canada DID | The three Linphone endpoints ring in parallel. If unanswered, shared mailbox 4102 receives the message. |
+| Canada DID | The three Zoiper endpoints ring in parallel. If unanswered, shared mailbox 4102 receives the message. |
 | Internal extension | Each four-digit number rings its assigned device. Verify two-way SIP audio and individual mailbox fallback. |
 | Unknown DID and RF boundary | An unlisted number has no route. Neither known DID reaches an RF transmit path. |
 | Operator patch | In the isolated lab, an operator deliberately enables the patch. Verify voice-to-radio and radio-to-voice independently, then clear the patch. |

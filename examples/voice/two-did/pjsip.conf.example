@@ -15,6 +15,6 @@ allow=ulaw
 direct_media=no
 
 [demo-yealink](portfolio-phone)
-[demo-linphone-mac](portfolio-phone)
-[demo-linphone-windows](portfolio-phone)
-[demo-linphone-ios](portfolio-phone)
+[demo-zoiper-mac](portfolio-phone)
+[demo-zoiper-windows](portfolio-phone)
+[demo-zoiper-ios](portfolio-phone)

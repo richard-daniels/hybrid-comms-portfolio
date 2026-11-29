@@ -1,6 +1,6 @@
 ; Teaching worksheet. Insert locally generated lab PINs in a separate test copy.
 [portfolio-mail]
 ; 4101 => <LAB-PIN>,Yealink
-; 4102 => <LAB-PIN>,Linphone macOS and shared Canada mailbox
-; 4103 => <LAB-PIN>,Linphone Windows
-; 4104 => <LAB-PIN>,Linphone iOS
+; 4102 => <LAB-PIN>,Zoiper macOS and shared Canada mailbox
+; 4103 => <LAB-PIN>,Zoiper Windows
+; 4104 => <LAB-PIN>,Zoiper iOS

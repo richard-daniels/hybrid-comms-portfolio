@@ -19,4 +19,4 @@ Start by confirming SIP audio in both directions. Then check bridge format, dire
 
 References: [ASL3 configuration structure](https://allstarlink.github.io/config/config-structure/), [ASL3 template inheritance](https://allstarlink.github.io/adv-topics/conftmpl/), and [DVSwitch Analog Bridge configuration example](https://github.com/DVSwitch/Analog_Bridge/blob/bookworm/opt/Analog_Bridge/Analog_Bridge.ini). For repository structure, see the [DVSwitch filesystem mirror guide](https://github.com/DVSwitch/Analog_Bridge/blob/bookworm/DVSwitch%20Filesystem-Mirror.md).
 
-[See the two-DID lab](two-did/) for desktop and mobile Linphone endpoints, Yealink, four-digit extensions, voicemail, and a separate operator patch test matrix.
+[See the two-DID lab](two-did/) for desktop and mobile Zoiper endpoints, Yealink, four-digit extensions, voicemail, and a separate operator patch test matrix.
