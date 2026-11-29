@@ -20,23 +20,41 @@
       <div class="nav-links">
         <a href="case-study.html#architecture">Architecture</a>
         <a href="case-study.html#bom">Reference BOM</a>
+        <a href="#voice-validation">Voice validation</a>
         <a href="#failover">Failover test</a>
         <a href="#codeplug">Codeplug field map</a>
       </div>
     </nav>
   </header>
   <main class="shell" id="main">
+    <section class="project" id="voice-validation">
+      <p class="eyebrow">Global Hybrid Communications Platform</p>
+      <h1>Voice and configuration validation</h1>
+      <p>On November 29, 2026, I checked the deployed Asterisk configuration and ran controlled calls. This summary combines Asterisk call records, service checks, and my audio observations. Numbers, addresses, and raw logs are omitted.</p>
+      <div class="table" role="region" aria-label="Voice validation results" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Check</th><th scope="col">Observed result</th><th scope="col">Evidence</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Inbound routing</th><td>Both numbers reached the same IVR, were labeled correctly in the call records, and supported two-way audio.</td><td>Asterisk call records and operator audio checks.</td></tr>
+            <tr><th scope="row">Outbound and internal calls</th><td>Both outbound routes had two-way audio. Internal blind and attended transfers connected with two-way audio.</td><td>Asterisk call records and operator observations.</td></tr>
+            <tr><th scope="row">Radio access</th><td>All three internal extensions reached both radio entries. A private remote radio client passed transmit and receive audio, and the external AllStarLink reachability probe passed.</td><td>Answered call records, operator audio checks, and the AllStarLink probe.</td></tr>
+            <tr><th scope="row">Configuration staging</th><td>The active statements in five installed Asterisk files matched the staged configuration. The review left the live configuration in place.</td><td>Read-only comparison against an isolated Ansible staging run on the host.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Handset-side audio mixing remains unverified on one client. The reachability probe establishes that the node responds externally. A link and audio test from a second registered node remains open. The satellite failover worksheet below is a separate test.</p>
+    </section>
     <section class="project" id="failover">
       <p class="eyebrow">Global Hybrid Communications Platform</p>
-      <h1>Satellite WAN failover test</h1>
+      <h2>Satellite WAN failover test</h2>
       <p><strong>Status:</strong> Test worksheet. The project overview reports lab failover. Measurements for this procedure are pending public documentation.</p>
-      <h2>Prerequisites</h2>
+      <h3>Prerequisites</h3>
       <ul>
         <li>Use an isolated lab with a primary terrestrial link, a satellite backup, and two authorized test SIP endpoints.</li>
         <li>Confirm that each WAN can independently reach the test service. Synchronize the test clocks and agree on acceptable recovery time and call behavior before the run.</li>
         <li>Use an approved interruption method for the primary link and confirm how to restore it before starting.</li>
       </ul>
-      <h2>Procedure and expected behavior</h2>
+      <h3>Procedure and expected behavior</h3>
       <ol>
         <li>On the primary WAN, place a baseline call and confirm bidirectional audio. Keep one test call active and record its start time.</li>
         <li>Interrupt the primary link and mark the time. Observe the selected WAN and whether the active call continues, loses audio, or drops.</li>
@@ -44,7 +62,7 @@
         <li>Restore the primary link. Observe failback according to the lab policy and check both active-call impact and a new call with bidirectional audio.</li>
         <li>If neither route restores service, end the run, restore normal link settings, and confirm baseline reachability before retrying.</li>
       </ol>
-      <h2>Evidence to capture</h2>
+      <h3>Evidence to capture</h3>
       <p>Record the date and time zone, run number, call-attempt interval, and agreed pass criteria. Set elapsed time zero at the recorded primary-link interruption. Report routes by role and use one clock for gateway events and call observations.</p>
       <div class="table" role="region" aria-label="Failover evidence worksheet" tabindex="0">
         <table>
@@ -59,7 +77,7 @@
         </table>
       </div>
       <p>The April 2026 overview has no linked configuration revision or run ID. It also reported average voice latency below 120 ms and packet loss below 1%. The active WAN and measurement window are undocumented.</p>
-      <h2>Pass rate</h2>
+      <h3>Pass rate</h3>
       <p>Run five complete cycles with new-call attempts every five seconds. A run passes when all five checks meet their targets. Any failed check fails the run. Missing evidence without a known failure leaves the run unscored.</p>
       <p><strong>Proposed target:</strong> At least four of five fully scored runs pass (80%). Calculate the pass rate as passing runs ÷ fully scored runs × 100. Report check-level rates separately.</p>
       <p><strong>Historical result:</strong> The April 2026 overview reported an overall PASS. The run count and individual outcomes are undocumented, so a measured pass rate is unavailable. Confirm the primary WAN recovery hold-down fits the proposed failback target before the next run.</p>

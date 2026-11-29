@@ -30,7 +30,7 @@
       <p><a href="hybrid-comms-employer-brief.pptx">Download the seven-slide engineering brief (PowerPoint)</a></p>
       <figure>
         <a href="assets/architecture.png"><img src="assets/architecture.png" width="1536" height="692" alt="Separate amateur radio and telephone routes, with shared Asterisk services and endpoint permissions"></a>
-        <figcaption>Reference architecture based on repository configuration. See the <a href="technical-reference.html#regulatory">amateur radio operating boundary</a> and the <a href="lab-artifacts.html#failover">historical WAN observations</a>.</figcaption>
+        <figcaption>Reference architecture based on repository configuration. See the <a href="technical-reference.html#regulatory">amateur radio operating boundary</a> and the <a href="lab-artifacts.html#voice-validation">controlled voice test results</a>.</figcaption>
       </figure>
       <ul>
         <li><strong>Separate traffic by role.</strong> Isolate management, voice and RF services, telemetry, and guest access so each boundary can be tested on its own.</li>
@@ -56,7 +56,9 @@
       </div>
     </section>
     <section class="project" id="validation">
-      <h2>Satellite failover validation</h2>
+      <h2>Voice and configuration validation</h2>
+      <p>I reconciled the Asterisk templates with the running service and checked the staged configuration without applying it. Controlled calls verified both inbound and outbound routes, internal transfers, and direct radio access. <a href="lab-artifacts.html#voice-validation">View the November test results</a>.</p>
+      <h3>Satellite failover validation</h3>
       <p>The April 2026 overview reports an approximate 25-second WAN failover observation. The events used to start and stop the clock are undocumented. A repeatable public test record is pending. A reproducible demonstration would document the baseline, loss of the primary link, time to restore a new call on satellite, effects on any active call, and recovery after returning to the primary route.</p>
       <p><a href="lab-artifacts.html#failover">Open the satellite failover test worksheet</a></p>
     </section>

@@ -24,7 +24,7 @@ The platform uses resilient IP transport for amateur radio linking and SIP telep
 | WAN transport | Models a primary WAN and a satellite backup WAN for continuity during a link outage. |
 | External networks | Represents the public telephone network and cloud service boundaries. |
 
-The radio route uses a hotspot, DVSwitch and AllStarLink 3. The telephone route uses Asterisk and a SIP provider. Some internal softphones have both AllStarLink access and outbound telephone permissions in the reviewed configuration. Running service boundaries are pending verification. See the [amateur radio operating boundary](docs/technical-reference.html#regulatory).
+The radio route uses a hotspot, DVSwitch and AllStarLink 3. The telephone route uses Asterisk and a SIP provider. Controlled tests confirmed direct radio dialing from three internal extensions. The inbound IVR uses a separate transfer context limited to internal phones. See the [amateur radio operating boundary](docs/technical-reference.html#regulatory).
 
 ## Engineering decisions
 
@@ -36,7 +36,7 @@ The radio route uses a hotspot, DVSwitch and AllStarLink 3. The telephone route 
 
 **Reported lab results.** The April 2026 lab overview reported internal and external voice calls, RF-to-VoIP bridging, SDR data capture and logging, WAN failover, and remote access. Supporting test records are pending public review.
 
-**Publicly validated results.** Pending publication of evidence.
+**November 2026 controlled tests.** The two inbound numbers, both outbound routes, and internal transfers passed two-way audio checks. Direct radio access passed from all three internal extensions, and a private radio client passed transmit and receive audio. A staging run matched the active statements in five installed Asterisk files. The [public validation summary](docs/lab-artifacts.html#voice-validation) gives the evidence sources and remaining limits.
 
 **Planned validation.** The existing showcase checklist informs the public test plan.
 
