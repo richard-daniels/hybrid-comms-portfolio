@@ -62,7 +62,11 @@ The April 2026 figures are historical observations without a linked configuratio
 
 The lab uses the Ubiquiti UniFi Network GUI and WLAN controller for routing, switching, wireless APs, VLANs, and WAN failover. The [failover worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover) defines the timing and evidence for each check.
 
-Banner icon sources: [Simple Icons](https://github.com/simple-icons/simple-icons) and [Lucide Terminal](https://lucide.dev/icons/terminal).
+## Asset credits
+
+The routing diagram is an original project illustration. The banner uses icons from [Simple Icons](https://github.com/simple-icons/simple-icons) and [Lucide Terminal](https://lucide.dev/icons/terminal). Consult the upstream repositories for their license notices and any brand-specific terms. The repository’s [MIT license](LICENSE) applies to original project material. Vendor names and marks identify the equipment and services discussed.
+
+This portfolio documents personal projects developed independently of federal employment. It does not imply employer or government endorsement.
 
 ## Runnable examples and configuration worksheets
 
