@@ -64,7 +64,7 @@ The lab uses the Ubiquiti UniFi Network GUI and WLAN controller for routing, swi
 
 ## Asset credits
 
-The routing diagram is an original project illustration. The banner uses icons from [Simple Icons](https://github.com/simple-icons/simple-icons) and [Lucide Terminal](https://lucide.dev/icons/terminal). Simple Icons publishes its icon artwork under [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md), with brand-specific terms where applicable. The [third-party notices](docs/third-party-notices.txt) reproduce the Lucide and Feather notices for the Terminal icon. The repository’s [MIT license](LICENSE) applies to original project material. Vendor names and marks identify the equipment and services discussed.
+The current routing diagram and homepage header are original project material covered by the [MIT license](LICENSE). Earlier banner versions used Simple Icons and Lucide Terminal. Their [third-party notices](docs/third-party-notices.txt) are retained for reference. The historical banner background and some older equipment illustrations have unverified provenance and are excluded from the current site and employer brief. Vendor names and marks identify the equipment and services discussed.
 
 This portfolio documents personal projects developed independently of federal employment. It does not imply employer or government endorsement.
 
