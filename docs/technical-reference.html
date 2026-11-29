@@ -25,7 +25,18 @@ th { color: var(--gold); }
 <h1>Technical architecture reference</h1>
 <p>This schematic uses example IP ranges and role labels for an RF, voice, and telemetry lab. It can be shared with an employer or radio reviewer.</p>
 <h2>Signal and transport paths</h2>
-<div class="flow"><h3>Voice and RF</h3><ol class="path" aria-label="Radio to telephone voice path"><li>Radio</li><li>Hotspot</li><li>DVSwitch</li><li>AllStarLink</li><li>Asterisk</li><li>SIP trunk / PSTN</li></ol><p>Asterisk, DVSwitch, and AllStarLink 3 (ASL3) run together on a cloud VPS. SIP handles call signaling, and RTP carries IP audio.</p></div>
+<div class="flow">
+<h3>Amateur radio</h3>
+<ol class="path" aria-label="Amateur radio route"><li>Radio</li><li>Hotspot</li><li>DVSwitch</li><li>AllStarLink 3 / app_rpt</li></ol>
+</div>
+<div class="flow">
+<h3>Telephone service</h3>
+<ol class="path" aria-label="SIP telephone route"><li>SIP softphone</li><li>Asterisk PBX</li><li>SIP provider</li><li>Public telephone network</li></ol>
+<p>Inbound provider calls enter a dedicated IVR in the reference configuration. The IVR offers internal phones, voicemail and system information.</p>
+</div>
+<p>DVSwitch and AllStarLink 3 (ASL3) share a cloud host with Asterisk. Internal softphone permissions in the reviewed configuration include both AllStarLink access and outbound telephone calling. Transfer, conference and network controls require verification on the running system.</p>
+<h3 id="regulatory">Amateur radio operating boundary</h3>
+<p>Any transmission on U.S. amateur frequencies remains subject to FCC Part 97, including restrictions on compensation and pecuniary interest. When a third party participates in stating a message, the control operator must be at the control point and continuously supervise that participation. The diagram describes the reference configuration. Live access controls and call permissions remain pending verification. <a href="https://www.ecfr.gov/current/title-47/section-97.113">47 CFR § 97.113</a> · <a href="https://www.ecfr.gov/current/title-47/section-97.115">47 CFR § 97.115</a></p>
 <div class="flow"><h3>ADS-B telemetry</h3><ol class="path" aria-label="Receive-only ADS-B data path"><li>Antenna</li><li>ADS-B Exchange USB receiver</li><li>Raspberry Pi 5</li><li>Docker Ultrafeeder</li><li>Feeders and local views</li></ol><p>This receive-only workload runs independently of the voice bridge.</p></div>
 <p class="flow"><strong>WAN</strong> · Lab gateway → primary terrestrial WAN or satellite backup. On repeat tests, record route selection, impact on an existing call, time to a successful new call, and return to the primary route separately.</p>
 </section>
@@ -35,7 +46,7 @@ th { color: var(--gold); }
 <thead><tr><th scope="col">Boundary</th><th scope="col">Example range</th><th scope="col">Intended traffic</th></tr></thead>
 <tbody>
 <tr><td>Management</td><td><code>192.0.2.0/24</code></td><td>Approved administration and automation. Remote administration uses a restricted management boundary.</td></tr>
-<tr><td>Voice and RF bridge</td><td><code>198.51.100.0/24</code></td><td>Radio bridge and PBX signaling and media. External calls traverse the SIP service boundary.</td></tr>
+<tr><td>Voice and RF bridge</td><td><code>198.51.100.0/24</code></td><td>Radio bridge traffic and PBX signaling and media share infrastructure. Dialplan contexts govern routes, and the SIP provider handles telephone network access.</td></tr>
 <tr><td>Telemetry</td><td><code>203.0.113.0/24</code></td><td>Receiver, local telemetry tooling, and outbound feeder connections.</td></tr>
 <tr><td>Guest and client access</td><td>Omitted</td><td>Internet access with management and service segments kept separate.</td></tr>
 </tbody></table></div>

@@ -24,13 +24,13 @@
     <section class="project" id="architecture">
       <p class="eyebrow">Global Hybrid Communications Platform</p>
       <h1>Network architecture</h1>
-      <p>A logical reference design for linking amateur radio and SIP voice, receiving SDR data, and maintaining an alternate path through satellite WAN.</p>
+      <p>A reference design for amateur radio linking, SIP telephony, SDR reception, and satellite WAN backup.</p>
       <p><a href="technical-reference.html">Technical architecture reference with example IP ranges and ADS-B operations</a></p>
-      <p><strong>My role:</strong> I designed and integrated the independent testbed and its RF-to-SIP voice path, SDR reception, and backup WAN.</p>
+      <p><strong>My role:</strong> I designed and integrated the independent testbed and its amateur radio links, SIP phone routes, SDR reception, and backup WAN.</p>
       <p><a href="hybrid-comms-employer-brief.pptx">Download the seven-slide engineering brief (PowerPoint)</a></p>
       <figure>
-        <a href="assets/architecture.png"><img src="assets/architecture.png" width="1536" height="1168" alt="Open the full system overview, including architecture, call flow, test objectives, and reported results"></a>
-        <figcaption>Complete system overview, version 2.5 (April 2026). The graphic summarizes reported lab results. The failover worksheet tracks the evidence needed for a reproducible public test record.</figcaption>
+        <a href="assets/architecture.png"><img src="assets/architecture.png" width="1536" height="692" alt="Separate amateur radio and telephone routes, with shared Asterisk services and endpoint permissions"></a>
+        <figcaption>Reference architecture based on repository configuration. See the <a href="technical-reference.html#regulatory">amateur radio operating boundary</a> and the <a href="lab-artifacts.html#failover">historical WAN observations</a>.</figcaption>
       </figure>
       <ul>
         <li><strong>Separate traffic by role.</strong> Isolate management, voice and RF services, telemetry, and guest access so each boundary can be tested on its own.</li>

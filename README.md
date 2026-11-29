@@ -10,11 +10,11 @@ Developed in El Segundo, CA
 
 Asterisk, DVSwitch, and AllStarLink 3 (ASL3) run together on a cloud VPS. The Raspberry Pi 4B runs OpenMediaVault only, and the Raspberry Pi 5 is the dedicated ADS-B receiver.
 
-The platform explores how radio and digital voice networks can interoperate with SIP telephony over resilient IP transport. It also illustrates where SDR workloads, remote access and cloud services fit in the broader design.
+The platform uses resilient IP transport for amateur radio linking and SIP telephony. It also illustrates where SDR workloads, remote access and cloud services fit in the broader design.
 
 ## Architecture
 
-![Complete system overview with logical architecture, voice flow, test objectives, and reported lab results](docs/assets/architecture.png)
+![Separate amateur radio and telephone routes, with shared Asterisk services and endpoint permissions](docs/assets/architecture.png)
 
 | Domain | Role in the reference design |
 | --- | --- |
@@ -24,7 +24,7 @@ The platform explores how radio and digital voice networks can interoperate with
 | WAN transport | Models a primary WAN and a satellite backup WAN for continuity during a link outage. |
 | External networks | Represents the public telephone network and cloud service boundaries. |
 
-The voice path runs through radio nodes, digital voice bridging and the SIP core. SDR data reception and logging are separate workloads within the radio domain.
+The radio route uses a hotspot, DVSwitch and AllStarLink 3. The telephone route uses Asterisk and a SIP provider. Some internal softphones have both AllStarLink access and outbound telephone permissions in the reviewed configuration. Running service boundaries are pending verification. See the [amateur radio operating boundary](docs/technical-reference.html#regulatory).
 
 ## Engineering decisions
 
@@ -34,7 +34,7 @@ The voice path runs through radio nodes, digital voice bridging and the SIP core
 
 ## Validation
 
-**Reported lab results.** The source graphic reports internal and external voice calls, RF-to-VoIP bridging, SDR data capture and logging, WAN failover, and remote access. Supporting test records are pending public review.
+**Reported lab results.** The April 2026 lab overview reported internal and external voice calls, RF-to-VoIP bridging, SDR data capture and logging, WAN failover, and remote access. Supporting test records are pending public review.
 
 **Publicly validated results.** Pending publication of evidence.
 
@@ -54,7 +54,7 @@ The voice path runs through radio nodes, digital voice bridging and the SIP core
 - [Satellite WAN failover test worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover)
 - [Annotated codeplug field map](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#codeplug)
 
-The complete version 2.5 system overview replaces the earlier cropped diagram. It shows terrestrial primary WAN and satellite failover and includes the project’s April 2026 reported lab metrics. The separate test worksheet lists evidence to capture for a reproducible public test record.
+The April 2026 figures are historical observations without a linked configuration revision or test-run record. The failover worksheet lists the measurements needed to reproduce them.
 
 [Download the employer-facing engineering brief (PowerPoint)](https://richard-daniels.github.io/hybrid-comms-portfolio/hybrid-comms-employer-brief.pptx) for the logical diagram, reference BOM, and reported failover observation.
 
