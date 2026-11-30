@@ -58,6 +58,4 @@ figcaption { color: var(--muted); margin-top: .6rem; font-size: .95rem; }
 
 .project-link { margin: .65rem 0 0; }
 
-.branded-banner { position: relative; container-type: inline-size; }
 .branded-banner img { width: 100%; }
-.banner-location { position: absolute; top: 28.85%; left: 3%; width: 13.5%; height: 3.2%; padding-left: .3cqw; background: #040811; color: #f3f7fe; font: .85cqw/1.25 Arial, sans-serif; white-space: nowrap; }

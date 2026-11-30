@@ -1,3 +1,5 @@
+![Rich Daniels engineering portfolio banner](docs/assets/banner.png)
+
 # Global Hybrid Communications Platform
 
 **Reference architecture · Personal amateur radio and telecommunications testbed**
@@ -62,7 +64,7 @@ The April 2026 figures are historical observations without a linked configuratio
 
 The lab uses the Ubiquiti UniFi Network GUI and WLAN controller for routing, switching, wireless APs, VLANs, and WAN failover. The [failover worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover) defines the timing and evidence for each check.
 
-The public brief shows logical architecture on slide 3 and a reference equipment list on slide 6. The public site links to the shareable [architecture graphic](docs/assets/architecture.png).
+The public brief shows logical architecture on slide 3, the April overview on slide 8, the equipment inventory on slide 9, and the detailed reference topology on slide 10. The public site links to the shareable [architecture graphic](docs/assets/architecture.png).
 
 ## Asset credits
 
