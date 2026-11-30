@@ -58,17 +58,17 @@ The radio route uses a hotspot, DVSwitch and AllStarLink 3. The telephone route 
 
 The April 2026 figures are historical observations without a linked configuration revision or test-run record. The failover worksheet lists the measurements needed to reproduce them.
 
-[Download the employer-facing engineering brief (PowerPoint)](https://richard-daniels.github.io/hybrid-comms-portfolio/hybrid-comms-employer-brief.pptx) for the logical diagram, reference BOM, and reported failover observation.
+[Download the employer-facing engineering brief (PowerPoint)](docs/hybrid-comms-employer-brief.pptx) for the logical diagram, reference BOM, and reported failover observation.
 
 [Technical architecture and ADS-B operations](https://richard-daniels.github.io/hybrid-comms-portfolio/technical-reference.html) documents the voice and telemetry paths, example segmentation, and Ansible, Linux/RHEL, and Unix skills.
 
 The lab uses the Ubiquiti UniFi Network GUI and WLAN controller for routing, switching, wireless APs, VLANs, and WAN failover. The [failover worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover) defines the timing and evidence for each check.
 
-The public brief shows logical architecture on slide 3, the April overview on slide 8, the equipment inventory on slide 9, and the detailed reference topology on slide 10. The public site links to the shareable [architecture graphic](docs/assets/architecture.png).
+The eight-slide public brief shows the component overview and verified routing on slides 3–4, the reference equipment list on slide 7, and automation and ADS-B telemetry on slide 8.
 
 ## Asset credits
 
-The public homepage displays the supplied portfolio banner. Earlier banner versions used Simple Icons and Lucide Terminal. The associated [third-party notices](docs/third-party-notices.txt) are retained. The [April 2026 system overview](docs/assets/system_overview.png) is displayed as historical project material. The [current reference diagram](docs/assets/architecture.png) shows verified routing boundaries.
+The public homepage displays the supplied portfolio banner. Earlier banner versions used Simple Icons and Lucide Terminal. The associated [third-party notices](docs/third-party-notices.txt) are retained. The [April 2026 system overview](docs/assets/system_overview.png) shows the overall architecture. The [routing diagram](docs/assets/architecture.png) adds the verified access boundaries.
 
 This portfolio documents personal projects developed independently of federal employment. It does not imply employer or government endorsement.
 
