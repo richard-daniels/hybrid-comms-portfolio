@@ -6,7 +6,7 @@
 
 **Rich Daniels**<br>
 IT | Network & Systems Integration Engineer | SATCOM | Secure Communications | RF<br>
-South Bay, Los Angeles
+Developed in South Bay, Los Angeles
 
 ## Overview
 
@@ -67,6 +67,11 @@ The lab uses the Ubiquiti UniFi Network GUI and WLAN controller for routing, swi
 The eight-slide public brief shows the component overview and verified routing on slides 3–4, the reference equipment list on slide 7, and automation and ADS-B telemetry on slide 8.
 
 ## Asset credits
+
+- [Public network topology](docs/assets/public-network-topology.png) shows the telephone, amateur radio, private remote access, WAN, and telemetry routes without site-specific addresses or identifiers.
+- [Public equipment inventory](docs/assets/public-equipment-inventory.png) groups equipment and services by role. The graphic uses text for vendor and model names.
+
+These are public adaptations of the detailed private topology and inventory slides.
 
 The public homepage displays the supplied portfolio banner. Earlier banner versions used Simple Icons and Lucide Terminal. The associated [third-party notices](docs/third-party-notices.txt) are retained. The [April 2026 system overview](docs/assets/system_overview.png) shows the overall architecture. The [routing diagram](docs/assets/architecture.png) adds the verified access boundaries.
 
