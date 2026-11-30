@@ -4,7 +4,7 @@
 
 **Rich Daniels**<br>
 IT | Network & Systems Integration Engineer | SATCOM | Secure Communications | RF<br>
-Developed in El Segundo, CA
+South Bay, Los Angeles
 
 ## Overview
 
@@ -61,6 +61,8 @@ The April 2026 figures are historical observations without a linked configuratio
 [Technical architecture and ADS-B operations](https://richard-daniels.github.io/hybrid-comms-portfolio/technical-reference.html) documents the voice and telemetry paths, example segmentation, and Ansible, Linux/RHEL, and Unix skills.
 
 The lab uses the Ubiquiti UniFi Network GUI and WLAN controller for routing, switching, wireless APs, VLANs, and WAN failover. The [failover worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover) defines the timing and evidence for each check.
+
+The public brief shows logical architecture on slide 3 and a reference equipment list on slide 6. The public site links to the shareable [architecture graphic](docs/assets/architecture.png).
 
 ## Asset credits
 
