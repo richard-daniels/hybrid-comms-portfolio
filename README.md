@@ -66,7 +66,7 @@ The public brief shows logical architecture on slide 3 and a reference equipment
 
 ## Asset credits
 
-The current routing diagram and homepage header are original project material covered by the [MIT license](LICENSE). Earlier banner versions used Simple Icons and Lucide Terminal. Their [third-party notices](docs/third-party-notices.txt) are retained for reference. The historical banner background and some older equipment illustrations have unverified provenance and are excluded from the current site and employer brief. Vendor names and marks identify the equipment and services discussed.
+The homepage and PowerPoint cover use the supplied portfolio banner. Earlier banner versions used Simple Icons and Lucide Terminal. The associated [third-party notices](docs/third-party-notices.txt) are retained. The [April 2026 system overview](docs/assets/system_overview.png) is displayed as historical project material. The [current reference diagram](docs/assets/architecture.png) shows verified routing boundaries.
 
 This portfolio documents personal projects developed independently of federal employment. It does not imply employer or government endorsement.
 
