@@ -64,7 +64,7 @@ The April 2026 figures are historical observations without a linked configuratio
 
 The lab uses the Ubiquiti UniFi Network GUI and WLAN controller for routing, switching, wireless APs, VLANs, and WAN failover. The [failover worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover) defines the timing and evidence for each check.
 
-The eight-slide public brief shows the component overview and verified routing on slides 3–4, the reference equipment list on slide 7, and automation and ADS-B telemetry on slide 8.
+The ten-slide public brief shows the component overview and verified routing on slides 3–4, the reference equipment list on slide 7, automation and ADS-B telemetry on slide 8, detailed network topology on slide 9, and the equipment inventory on slide 10.
 
 ## Asset credits
 
