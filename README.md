@@ -6,7 +6,7 @@
 
 **Rich Daniels**<br>
 IT | Network & Systems Integration Engineer | SATCOM | Secure Communications | RF<br>
-Developed in South Bay, Los Angeles
+
 
 ## Overview
 
