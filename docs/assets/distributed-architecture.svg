@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">December 2026 distributed communications reference architecture</title>
+<desc id="desc">Public telephone provider to voice PBX. Authorized radio services are separate. Private encrypted audio connects the voice PBX to a multimedia platform, which serves native SIP, browser conferencing and controlled external video. Separate infrastructure and configuration management functions are shown.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#426582"/></marker></defs>
+<rect x="0" y="0" width="1200" height="620" fill="#f7fafc"/>
+<text x="42" y="49" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#18314b">Distributed hybrid communications</text>
+<text x="43" y="77" font-family="Arial,sans-serif" font-size="15" fill="#486176">Sanitized logical roles · December 2026 · not a physical network inventory</text>
+<g font-family="Arial,sans-serif" text-anchor="middle" font-size="18" fill="#18314b">
+<rect x="45" y="150" width="218" height="100" rx="12" fill="#e4f0fb" stroke="#7398bd" stroke-width="2"/><text x="154" y="188" font-weight="700">Public telephony</text><text x="154" y="214" font-size="15">Provider / IVR</text>
+<rect x="360" y="150" width="220" height="100" rx="12" fill="#dcedf5" stroke="#5986a5" stroke-width="2"/><text x="470" y="186" font-weight="700">Voice core</text><text x="470" y="212" font-size="15">Asterisk / ASL3 / DVSwitch</text>
+<rect x="695" y="150" width="236" height="100" rx="12" fill="#e0ede4" stroke="#6d9b79" stroke-width="2"/><text x="813" y="186" font-weight="700">Multimedia core</text><text x="813" y="212" font-size="15">FreeSWITCH / FSPBX</text>
+<rect x="978" y="118" width="187" height="70" rx="12" fill="#f0e9f9" stroke="#a38bbb" stroke-width="2"/><text x="1072" y="146" font-size="16" font-weight="700">SIP / WebRTC</text><text x="1072" y="167" font-size="14">Client endpoints</text>
+<rect x="978" y="210" width="187" height="70" rx="12" fill="#f0e9f9" stroke="#a38bbb" stroke-width="2"/><text x="1072" y="238" font-size="16" font-weight="700">Conferencing</text><text x="1072" y="259" font-size="14">Audio and video</text>
+<rect x="695" y="335" width="236" height="84" rx="12" fill="#f6ebdc" stroke="#b99b64" stroke-width="2"/><text x="813" y="368" font-size="17" font-weight="700">External SIP video</text><text x="813" y="392" font-size="14">Approved test destinations</text>
+<rect x="360" y="335" width="220" height="84" rx="12" fill="#f3e8df" stroke="#bd9a76" stroke-width="2"/><text x="470" y="370" font-size="17" font-weight="700">Private radio</text><text x="470" y="392" font-size="14">Authorized RF paths</text>
+<rect x="97" y="491" width="414" height="80" rx="12" fill="#edf1f5" stroke="#879aaa" stroke-width="2"/><text x="304" y="521" font-size="17" font-weight="700">Configuration management</text><text x="304" y="546" font-size="14">Git · Ansible · ECR · security · V&amp;V</text>
+<rect x="695" y="491" width="414" height="80" rx="12" fill="#edf1f5" stroke="#879aaa" stroke-width="2"/><text x="902" y="521" font-size="17" font-weight="700">Network infrastructure</text><text x="902" y="546" font-size="14">BGP · IPv6 · VPN / private overlay</text>
+</g>
+<g stroke="#426582" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M263 200 H360"/><path d="M580 200 H695"/><path d="M931 185 L978 153"/><path d="M931 218 L978 245"/><path d="M813 250 V335"/><path d="M470 250 V335"/></g>
+<text x="630" y="158" font-family="Arial,sans-serif" font-size="13" fill="#28516b" text-anchor="middle">Private SIP audio</text>
+<text x="593" y="177" font-family="Arial,sans-serif" font-size="12" fill="#28516b" text-anchor="middle">Encrypted overlay</text>
+<text x="485" y="318" font-family="Arial,sans-serif" font-size="12" fill="#744b2a">Restricted</text>
+<text x="812" y="318" font-family="Arial,sans-serif" font-size="12" fill="#744b2a" text-anchor="middle">Controlled</text>
+<path d="M263 257 V294 H345" fill="none" stroke="#ad6666" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="64" y="309" font-family="Arial,sans-serif" font-size="13" fill="#8b4b4b">No public PSTN-to-RF route</text>
+<g stroke="#81919f" stroke-dasharray="6 5" fill="none" stroke-width="2"><path d="M304 491 V451 H470 V419"/><path d="M902 491 V453 H812 V419"/></g>
+</svg>

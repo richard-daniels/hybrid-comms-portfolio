@@ -38,6 +38,22 @@
       </div>
       <p>Handset-side audio mixing remains unverified on one client. The reachability probe establishes that the node responds externally. A link and audio test from a second registered node remains open. The satellite failover worksheet below is a separate test.</p>
     </section>
+    <section class="project" id="december-validation">
+      <p class="eyebrow">December 2026 · owner-accepted lab tests</p>
+      <h2>Distributed SIP and multimedia validation</h2>
+      <p>Results summarize the operator's accepted regression checks and available configuration evidence. They do not represent an independent security assessment or a full multi-site recovery exercise. Sensitive logs and configuration remain in the private engineering repository.</p>
+      <div class="table" role="region" aria-label="December 2026 distributed lab validation" tabindex="0">
+        <table><thead><tr><th scope="col">Domain</th><th scope="col">Result</th><th scope="col">Qualification</th></tr></thead><tbody>
+          <tr><th scope="row">Private inter-PBX SIP</th><td>Operator-accepted bidirectional audio and conference routing checks.</td><td>Approved destination routes over private encrypted transport; not a full failover test.</td></tr>
+          <tr><th scope="row">Native SIP conferencing</th><td>Operator-accepted audio/video conference participation and PIN checks.</td><td>Additional endpoint and load regressions remain open.</td></tr>
+          <tr><th scope="row">Browser WebRTC</th><td>Conference registration, PIN entry and browser media tested.</td><td>General bidirectional endpoint calling and decline handling not yet fully revalidated.</td></tr>
+          <tr><th scope="row">Controlled external SIP video</th><td>Authorized external test destination connected in the lab.</td><td>Arbitrary URI dialing and other providers remain outside the validated scope.</td></tr>
+          <tr><th scope="row">Service security</th><td>Compatible private SIP endpoint TLS/SRTP and HTTPS paths checked.</td><td>External leg media and automated certificate deployment are separate controls.</td></tr>
+          <tr><th scope="row">Public telephone and private radio</th><td>Approved voice routes passed operator checks with separate access policies.</td><td>Not an unrestricted PSTN-to-RF bridge.</td></tr>
+        </tbody></table>
+      </div>
+      <p><strong>Remaining engineering work:</strong> reconcile legacy deployment templates before any production automation, verify reboot and restore behavior, complete certificate lifecycle testing, review remaining firewall/access controls and run broader WebRTC regression.</p>
+    </section>
     <section class="project" id="failover">
       <p class="eyebrow">Global Hybrid Communications Platform</p>
       <h2>Satellite WAN failover test</h2>

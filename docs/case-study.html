@@ -32,6 +32,22 @@
         <li><strong>Plan for transport loss.</strong> Use satellite as the alternate WAN and assess new and active voice sessions separately during failover and recovery.</li>
       </ul>
     </section>
+    <section class="project" id="distributed-architecture">
+      <p class="eyebrow">December 2026 baseline</p>
+      <h2>Distributed communications architecture</h2>
+      <p>Separate voice/radio, multimedia, network infrastructure and configuration-management roles allow each service boundary to be verified independently. Authorized SIP audio is exchanged between the voice and multimedia cores over private encrypted transport. Public telephone access and private amateur-radio service are distinct routing domains.</p>
+      <figure>
+        <a href="assets/distributed-architecture.svg"><img src="assets/distributed-architecture.svg" loading="lazy" width="1200" height="620" alt="Sanitized distributed engineering topology and service boundaries"></a>
+        <figcaption>High-level public diagram; private addresses, credentials, node identifiers and administrative controls are excluded.</figcaption>
+      </figure>
+      <ul>
+        <li><strong>Voice and radio:</strong> Asterisk, AllStarLink 3 and DVSwitch, with restricted RF access.</li>
+        <li><strong>Multimedia:</strong> FreeSWITCH/FSPBX, native SIP endpoints, WebRTC and audio/video conferencing.</li>
+        <li><strong>Transport:</strong> Private overlay networking with a separate infrastructure function for BGP/IPv6/VPN.</li>
+        <li><strong>Operations:</strong> Git, Ansible, configuration review, security registers and change-controlled deployment.</li>
+      </ul>
+      <p>Operator-reported lab regression checks passed for the approved voice, conferencing and external video paths. Automated configuration reconciliation and disaster-recovery validation remain pending. See the <a href="lab-artifacts.html#december-validation">December validation summary</a>.</p>
+    </section>
     <section class="project" id="bom">
       <h2>Reference bill of materials</h2>
       <p>Component roles and selection criteria for a comparable lab.</p>

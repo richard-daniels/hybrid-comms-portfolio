@@ -28,6 +28,18 @@ The platform uses resilient IP transport for amateur radio linking and SIP telep
 
 The radio route uses a hotspot, DVSwitch and AllStarLink 3. The telephone route uses Asterisk and a SIP provider. Controlled tests confirmed direct radio dialing from three internal extensions. The inbound IVR uses a separate transfer context limited to internal phones. See the [amateur radio operating boundary](docs/technical-reference.html#regulatory).
 
+## December 2026 — Distributed Communications Architecture
+
+The engineering testbed now has separate Asterisk/AllStarLink 3/DVSwitch voice and RF services and a FreeSWITCH/FSPBX multimedia service. They exchange approved SIP audio routes across a private encrypted overlay. Native SIP clients, browser-based WebRTC, audio/video conferencing and a controlled external SIP video test were exercised in operator-accepted laboratory checks.
+
+The public telephone service remains logically separated from private amateur-radio paths. Communications privacy includes TLS/SRTP on compatible private endpoint paths, while the private inter-PBX trunk uses encrypted overlay transport. This is not a claim of end-to-end media encryption for all public or external legs.
+
+Engineering change control, Git/Ansible configuration management, security review and verification tracking support the reference baseline. Full deployment-template reconciliation, broader endpoint regression, automated certificate deployment and disaster-recovery exercises remain follow-on work, not completed validations.
+
+[View the distributed architecture diagram](docs/assets/distributed-architecture.svg) · [Read the December validation summary](docs/lab-artifacts.html#december-validation) · [Architecture case study](docs/case-study.html#distributed-architecture)
+
+The diagrams and measurements below represent earlier historical baselines unless individually dated otherwise.
+
 ## Engineering decisions
 
 - **Define integration boundaries.** Record what crosses each interface, which direction it travels, and what happens when a dependency is unavailable.
