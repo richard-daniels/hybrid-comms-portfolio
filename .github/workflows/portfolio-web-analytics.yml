@@ -1,0 +1,46 @@
+name: Portfolio Web Analytics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 8 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portfolio-web-analytics
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_WEB_ANALYTICS_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: "9fd08da0b0622ed85e7f5ad9e3dac89f"
+      CLOUDFLARE_SITE_TAG: "28c2881ab4f14c7dba0559fef3f6ff53"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check read-only analytics credential
+        id: token
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Set Actions secret CLOUDFLARE_WEB_ANALYTICS_TOKEN to enable the dashboard."
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Generate seven-day aggregate dashboard
+        if: steps.token.outputs.configured == 'true'
+        run: python3 .github/scripts/update-web-analytics.py
+      - name: Commit dashboard only when it changes
+        if: steps.token.outputs.configured == 'true'
+        run: |
+          if git diff --quiet -- docs/assets/web-analytics-status.svg; then
+            echo "No update needed"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/assets/web-analytics-status.svg
+          git commit -m "Refresh aggregate Cloudflare Web Analytics dashboard"
+          git push

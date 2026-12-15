@@ -103,3 +103,9 @@ This portfolio documents personal projects developed independently of federal em
 ## December 2026 presentation reconciliation
 
 The replacement twelve-slide brief and role-level graphics describe the distributed voice and multimedia baseline. Historical test records remain historical; production template reconciliation and recovery validation remain deferred.
+
+## Portfolio Web Analytics
+
+![Cloudflare Web Analytics — seven-day aggregate portfolio traffic](docs/assets/web-analytics-status.svg)
+
+This is an automated seven-day summary from Cloudflare Web Analytics for the [engineering portfolio](https://richard-daniels.github.io/hybrid-comms-portfolio/). Updated daily after its read-only API secret is configured. **Visits are not unique people**; geographic results are approximate, and aggregate counts may be sampled. No visitor identities or IP addresses are published.

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Portfolio Web Analytics setup pending">
+<rect width="900" height="240" rx="18" fill="#09182a"/>
+<text x="30" y="52" fill="#f5f8ff" font-family="Arial" font-size="27" font-weight="bold">Engineering Portfolio · Web Analytics</text>
+<text x="30" y="106" fill="#e3bc66" font-family="Arial" font-size="23">Data feed setup pending</text>
+<text x="30" y="148" fill="#c4d4e7" font-family="Arial" font-size="17">Seven-day aggregate metrics will appear after the read-only Cloudflare API token is configured.</text>
+<text x="30" y="193" fill="#96adc5" font-family="Arial" font-size="15">No visitor-level data or IP addresses will be published.</text>
+</svg>
