@@ -38,6 +38,12 @@ Engineering change control, Git/Ansible configuration management, security revie
 
 [View the distributed architecture diagram](docs/assets/distributed-architecture.svg) · [Read the December validation summary](docs/lab-artifacts.html#december-validation) · [Architecture case study](docs/case-study.html#distributed-architecture)
 
+## December 2026 — Multi-Region IPv6 Transport Validation
+
+A Toronto–Tokyo infrastructure lab demonstrated public IPv6 connectivity across regional cloud nodes using **WireGuard tunneling over a Tailscale private overlay**. The design applied **source-preserving IPv6 forwarding and policy-based routing** so the remote node could use its designated public IPv6 address without changing its native internet connectivity.
+
+**Automated recovery** used systemd-managed WireGuard services and explicit startup ordering for persistent address assignment. Controlled reboots of **both nodes** passed post-startup verification: encrypted tunnel services and routing recovered, the remote public IPv6 address was restored, and source-bound outbound IPv6 connectivity was confirmed. The tests validate reboot recovery and the exercised IPv6 path; they do not establish general application availability or network failover performance.
+
 The diagrams and measurements below represent earlier historical baselines unless individually dated otherwise.
 
 ## Engineering decisions
