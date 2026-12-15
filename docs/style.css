@@ -9,21 +9,21 @@
   --gold: #ffd16b;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--navy); color: var(--text); font: 1rem/1.65 system-ui, sans-serif; }
+body { margin: 0; background: var(--navy); color: var(--text); font: 1.0625rem/1.7 system-ui, sans-serif; }
 a { color: var(--blue); text-underline-offset: .24em; }
 a:hover { color: var(--gold); }
 a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
 img { display: block; max-width: 100%; height: auto; }
 p { margin: 0 0 1rem; color: var(--muted); }
 h1, h2, h3, h4 { margin: 0 0 .65rem; line-height: 1.22; letter-spacing: -.02em; text-wrap: balance; }
-h1 { font-size: clamp(2rem, 4vw, 3.15rem); }
-h2 { font-size: clamp(1.45rem, 2.65vw, 2rem); }
+h1 { font-size: clamp(2.25rem, 4.5vw, 3.5rem); }
+h2 { font-size: clamp(1.5rem, 2.8vw, 2.15rem); }
 h3 { font-size: clamp(1.18rem, 1.8vw, 1.4rem); }
 h4 { font-size: 1.07rem; }
 p, li { overflow-wrap: anywhere; }
 .project > p, .project-intro, figcaption { max-width: 72ch; }
 .project > h2:not(:first-child), .project > h3:not(:first-child) { margin-top: 1.45rem; }
-.shell { width: min(72rem, calc(100% - 2rem)); margin-inline: auto; }
+.shell { width: min(80rem, calc(100% - 2rem)); margin-inline: auto; }
 .skip { position: absolute; left: 1rem; top: -5rem; padding: .6rem; background: var(--navy); }
 .skip:focus { top: .5rem; }
 .bar { border-bottom: 1px solid var(--line); }
