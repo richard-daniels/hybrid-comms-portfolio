@@ -8,6 +8,11 @@
 IT | Network & Systems Integration Engineer | SATCOM | Secure Communications | RF<br>
 
 
+## December 2026 — Arista cEOS EVPN/MLAG Codespaces Lab
+
+The six-node Arista cEOS/Containerlab fabric reached a **verified working baseline** on December 18, 2026: six running containers, six successful Ansible eAPI hostname checks, and six synchronized startup configurations. A private recovery snapshot was created. Clean AVD rebuild/redeploy and end-to-end forwarding remain **unverified**. [Read the public validation and access overview](docs/arista-ceos-evpn-mlag-lab.md).
+
+
 ## Overview
 
 Asterisk, DVSwitch, and AllStarLink 3 (ASL3) run together on a cloud VPS. The Raspberry Pi 4B runs OpenMediaVault only, and the Raspberry Pi 5 is the dedicated ADS-B receiver.
