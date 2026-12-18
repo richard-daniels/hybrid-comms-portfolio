@@ -82,7 +82,7 @@ The April 2026 figures are historical observations without a linked configuratio
 
 The lab uses the Ubiquiti UniFi Network GUI and WLAN controller for routing, switching, wireless APs, VLANs, and WAN failover. The [failover worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover) defines the timing and evidence for each check.
 
-The twelve-slide public brief shows the component overview and verified routing on slides 3–4, the reference equipment list on slide 7, automation and ADS-B telemetry on slide 8, detailed network topology on slide 9, and the equipment inventory on slide 10.
+The fourteen-slide public engineering brief covers the component overview, routing, reference equipment, automation, ADS-B telemetry, network topology, and equipment inventory. Slide-by-slide references should be verified against the current presentation before being published.
 
 ## Asset credits
 
@@ -102,4 +102,4 @@ This portfolio documents personal projects developed independently of federal em
 
 ## December 2026 presentation reconciliation
 
-The replacement twelve-slide brief and role-level graphics describe the distributed voice and multimedia baseline. Historical test records remain historical; production template reconciliation and recovery validation remain deferred.
+The replacement fourteen-slide brief and role-level graphics describe the distributed voice and multimedia baseline. Historical test records remain historical; production template reconciliation and recovery validation remain deferred.
