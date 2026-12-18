@@ -10,7 +10,15 @@ IT | Network & Systems Integration Engineer | SATCOM | Secure Communications | R
 
 ## December 2026 — Arista cEOS EVPN/MLAG Codespaces Lab
 
-The six-node Arista cEOS/Containerlab fabric reached a **verified working baseline** on December 18, 2026: six running containers, six successful Ansible eAPI hostname checks, and six synchronized startup configurations. A private recovery snapshot was created. Clean AVD rebuild/redeploy and end-to-end forwarding remain **unverified**. [Read the public validation and access overview](docs/arista-ceos-evpn-mlag-lab.md).
+The six-node Arista cEOS/Containerlab fabric reached a **verified working baseline** on December 18, 2026. The initial checks recorded six successful eAPI authentications, four active MLAG leaf switches, eight established leaf-to-spine EVPN sessions and four operational VXLAN interfaces. At 16:01 the latest inspection showed **0/6 containers running**; recovery and repeat validation remain pending. See the standalone baseline below and [public lab record](docs/arista-ceos-evpn-mlag-lab.md).
+
+
+## Standalone network lab baselines
+
+The 12-slide public employer brief covers the hybrid communications platform. The following standalone PowerPoints use a common dark-navy, teal and Calibri design, and each includes a notional architecture diagram.
+
+- [Arista cEOS EVPN/MLAG lab baseline (7 slides)](docs/Arista_cEOS_Lab_Baseline_2026-12-18.pptx) — prior control-plane and management verification, current stopped state, recovery and outstanding tests.
+- [Cisco CML dual-WAN lab baseline v2.1 (7 slides)](docs/Cisco_CML_Dual_WAN_Lab_Baseline_v2.1_2026-12-18.pptx) — OSPF primary/backup path selection, observed interruption and portable recovery.
 
 
 ## Overview
@@ -87,7 +95,7 @@ The April 2026 figures are historical observations without a linked configuratio
 
 The lab uses the Ubiquiti UniFi Network GUI and WLAN controller for routing, switching, wireless APs, VLANs, and WAN failover. The [failover worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover) defines the timing and evidence for each check.
 
-The fourteen-slide public engineering brief covers the component overview, routing, reference equipment, automation, ADS-B telemetry, network topology, and equipment inventory. Slide-by-slide references should be verified against the current presentation before being published.
+The twelve-slide public engineering brief covers the component overview, routing, reference equipment, automation, ADS-B telemetry, network topology, and equipment inventory. Slide-by-slide references should be verified against the current presentation before being published.
 
 ## Asset credits
 
@@ -107,4 +115,4 @@ This portfolio documents personal projects developed independently of federal em
 
 ## December 2026 presentation reconciliation
 
-The replacement fourteen-slide brief and role-level graphics describe the distributed voice and multimedia baseline. Historical test records remain historical; production template reconciliation and recovery validation remain deferred.
+The replacement twelve-slide brief and role-level graphics describe the distributed voice and multimedia baseline. Historical test records remain historical; production template reconciliation and recovery validation remain deferred.
