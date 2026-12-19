@@ -15,7 +15,7 @@ The six-node Arista cEOS/Containerlab fabric reached a **verified working baseli
 
 ## Standalone network lab baselines
 
-The 12-slide public employer brief covers the hybrid communications platform. The following standalone PowerPoints use a common dark-navy, teal and Calibri design, and each includes a notional architecture diagram.
+The 13-slide public employer brief covers the hybrid communications platform. Slide 13 integrates the operational network, Cisco CML dual-WAN baseline, and Arista cEOS EVPN/MLAG fabric as separate validation environments in a notional architecture. The following standalone PowerPoints use a common dark-navy, teal and Calibri design, and each includes a notional architecture diagram.
 
 - [Arista cEOS EVPN/MLAG lab baseline (7 slides)](docs/Arista_cEOS_Lab_Baseline_2026-12-18.pptx) — prior control-plane and management verification, current stopped state, recovery and outstanding tests.
 - [Cisco CML dual-WAN lab baseline v2.1 (7 slides)](docs/Cisco_CML_Dual_WAN_Lab_Baseline_v2.1_2026-12-18.pptx) — OSPF primary/backup path selection, observed interruption and portable recovery.
@@ -95,7 +95,7 @@ The April 2026 figures are historical observations without a linked configuratio
 
 The lab uses the Ubiquiti UniFi Network GUI and WLAN controller for routing, switching, wireless APs, VLANs, and WAN failover. The [failover worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover) defines the timing and evidence for each check.
 
-The twelve-slide public engineering brief covers the component overview, routing, reference equipment, automation, ADS-B telemetry, network topology, and equipment inventory. Slide-by-slide references should be verified against the current presentation before being published.
+The thirteen-slide public engineering brief covers the component overview, routing, reference equipment, automation, ADS-B telemetry, network topology, and equipment inventory. Slide-by-slide references should be verified against the current presentation before being published.
 
 ## Asset credits
 
@@ -115,4 +115,4 @@ This portfolio documents personal projects developed independently of federal em
 
 ## December 2026 presentation reconciliation
 
-The replacement twelve-slide brief and role-level graphics describe the distributed voice and multimedia baseline. Historical test records remain historical; production template reconciliation and recovery validation remain deferred.
+The replacement thirteen-slide brief and role-level graphics describe the distributed voice and multimedia baseline. Historical test records remain historical; production template reconciliation and recovery validation remain deferred.
