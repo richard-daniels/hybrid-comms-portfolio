@@ -60,7 +60,9 @@ figcaption { color: var(--muted); margin-top: .6rem; font-size: 1rem; }
 
 .project-link { margin: .65rem 0 0; }
 
-.branded-banner img { width: 100%; }
+.branded-banner a { display: block; }
+.branded-banner a:focus-visible { outline-offset: -4px; }
+.branded-banner img { width: 100%; height: auto; }
 
 .table { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; }

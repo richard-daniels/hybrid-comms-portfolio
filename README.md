@@ -1,4 +1,4 @@
-![Rich Daniels engineering portfolio banner](docs/assets/banner.png)
+[![Rich Daniels — IT, network and systems integration, SATCOM, secure communications and RF; wireless, VoIP, networks, SDR, cloud services and automation with Ansible, Linux/RHEL and Unix.](docs/assets/banner.png)](docs/assets/banner.png)
 
 # Global Hybrid Communications Platform
 
@@ -109,7 +109,7 @@ The thirteen-slide public engineering brief covers the component overview, routi
 
 The first two graphics are public adaptations of the detailed private topology and inventory slides. The lab graphics are direct renders of the standalone baseline presentation diagrams.
 
-The public homepage displays the supplied portfolio banner. Earlier banner versions used Simple Icons and Lucide Terminal. The associated [third-party notices](docs/third-party-notices.txt) are retained. The [April 2026 system overview](docs/assets/system_overview.png) shows the overall architecture. The [routing diagram](docs/assets/architecture.png) adds the verified access boundaries.
+The public homepage displays the updated high-legibility portfolio banner. Earlier banner versions used Simple Icons and Lucide Terminal. The associated [third-party notices](docs/third-party-notices.txt) are retained. The [April 2026 system overview](docs/assets/system_overview.png) shows the overall architecture. The [routing diagram](docs/assets/architecture.png) adds the verified access boundaries.
 
 This portfolio documents personal projects developed independently of federal employment. It does not imply employer or government endorsement.
 
