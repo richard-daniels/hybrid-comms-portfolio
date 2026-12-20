@@ -49,7 +49,7 @@
         <h2 id="project-title">Global Hybrid Communications Platform</h2>
         <p>An independent engineering testbed and reference design for amateur radio linking and SIP telephony, with satellite as the backup WAN and cloud service integration.</p>
         <a class="button" href="case-study.html#architecture">Logical network architecture</a>
-        <p class="project-link"><a href="hybrid-comms-employer-brief.pptx">Download the 13-slide employer brief (PowerPoint)</a> · <a href="hybrid-comms-employer-brief.pdf">View all 13 pages (PDF)</a></p>
+        <p class="project-link"><a href="hybrid-comms-employer-brief.pptx">Download the 14-slide employer brief (PowerPoint)</a> · <a href="hybrid-comms-employer-brief.pdf">View all 14 pages (PDF)</a></p>
         <p class="project-link"><a href="case-study.html#bom">Reference bill of materials</a> · <a href="lab-artifacts.html#failover">Satellite failover test</a> · <a href="lab-artifacts.html#codeplug">Codeplug field map</a> · <a href="lab-artifacts.html#examples">Runnable lab examples</a></p>
         <p class="project-link"><a href="https://github.com/richard-daniels/hybrid-comms-portfolio#readme">Read the project README</a></p>
       </div>
@@ -88,7 +88,7 @@
       </figure>
       <figure aria-labelledby="arista-notional-caption">
         <a href="assets/arista-ceos-notional-architecture.png" aria-label="Open full-size Arista cEOS EVPN MLAG fabric with two spines, four leaves, eight uplinks and four MLAG peer links"><img src="assets/arista-ceos-notional-architecture.png" width="1280" height="720" loading="lazy" alt="Arista cEOS EVPN MLAG fabric with two spines, four leaves, eight uplinks and four MLAG peer links"></a>
-        <figcaption id="arista-notional-caption"><strong>Arista cEOS EVPN/MLAG notional architecture — two spines, four leaves and 12 links.</strong> Control-plane baseline; endpoint forwarding and restart validation remain open. <a href="Arista_cEOS_Lab_Baseline_2026-12-18.pptx">Baseline PowerPoint</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/arista-evpn-mlag">Topology YAML, EOS templates and AVD source</a>.</figcaption>
+        <figcaption id="arista-notional-caption"><strong>Arista cEOS EVPN/MLAG notional architecture — two spines, four leaves and 12 links.</strong> December 20 recovery: all 12 links restored, eight EVPN sessions established, six eAPI checks passed and 10/10 cross-pod VRF1 loopback pings succeeded. Host-to-host traffic remains untested. <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/arista-evpn-mlag/validation-2026-12-20.md">Validation record</a>. <a href="Arista_cEOS_Lab_Baseline_2026-12-18.pptx">Baseline PowerPoint</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/arista-evpn-mlag">Topology YAML, EOS templates and AVD source</a>.</figcaption>
       </figure>
       <figure aria-labelledby="cml-notional-caption">
         <a href="assets/cisco-cml-notional-architecture.png" aria-label="Open full-size Cisco dual-WAN lab with HQ and remote clients, switches and firewalls, edge routers, ISP-A primary and ISP-B backup"><img src="assets/cisco-cml-notional-architecture.png" width="1280" height="720" loading="lazy" alt="Cisco dual-WAN lab with HQ and remote clients, switches and firewalls, edge routers, ISP-A primary and ISP-B backup"></a>
@@ -98,7 +98,7 @@
     <section class="project" id="network-lab-baselines">
       <h2>Standalone network lab baselines</h2>
       <p>Independent virtual networking labs with notional architecture diagrams and evidence-based results.</p>
-      <ul><li><a href="Arista_cEOS_Lab_Baseline_2026-12-18.pptx">Arista cEOS EVPN/MLAG baseline (7-slide PowerPoint)</a> — earlier control-plane checks passed; all six switches were stopped at the latest inspection.</li><li><a href="Cisco_CML_Dual_WAN_Lab_Baseline_v2.1_2026-12-18.pptx">Cisco CML dual-WAN v2.1 baseline (7-slide PowerPoint)</a> — validated primary/backup routing and portable lab recovery.</li></ul>
+      <ul><li><a href="Arista_cEOS_Lab_Baseline_2026-12-18.pptx">Arista cEOS EVPN/MLAG baseline (8-slide PowerPoint)</a> — December 20 recovery verified; bidirectional tenant VRF1 diagnostic loopback pings passed with zero loss; attached hosts remain untested. <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/arista-evpn-mlag/validation-2026-12-20.md">Validation record</a>.</li><li><a href="Cisco_CML_Dual_WAN_Lab_Baseline_v2.1_2026-12-18.pptx">Cisco CML dual-WAN v2.1 baseline (7-slide PowerPoint)</a> — validated primary/backup routing and portable lab recovery.</li></ul>
       <h3>Configuration templates and topology files</h3>
       <ul>
         <li><strong>Cisco CML dual-WAN v2.1:</strong> <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/cml/dual-wan/v2.1">ten device templates and recovery instructions</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/cml/dual-wan/v2.1/Cisco-Enterprise-Dual-WAN-Lab-v2.1-Portable.template.yaml">portable CML YAML</a>. Sanitized from the independently tested baseline; local credential substitution and repeat validation required.</li>

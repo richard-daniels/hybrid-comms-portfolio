@@ -25,13 +25,17 @@ Within the EOS CLI, run `enable` and read-only commands such as `show version` o
 AVD build uses `eos_designs` and `eos_cli_config_gen`; deployment uses `eos_config_deploy_eapi`; validation playbook uses `anta_runner`.
 
 ## Validation boundary
-This is a **working baseline**, not a completed production or end-to-end test. Reproducibility of AVD-generated credentials, clean rebuild/redeploy, and end-to-end forwarding remain open. No private credentials, account hashes, Vault files or recovery snapshots are published here.
+This is a **working baseline**, not a completed production or end-to-end test. Reproducibility of AVD-generated credentials, clean AVD rebuild/redeploy, full ANTA and host-to-host forwarding remain open; cross-pod VRF1 diagnostic loopback forwarding passed on December 20. No private credentials, account hashes, Vault files or recovery snapshots are published here.
 
-## Standalone PowerPoint and runtime status (16:01, December 18, 2026)
+## Standalone PowerPoint and historical runtime status (16:01, December 18, 2026)
 
-[Arista cEOS lab baseline (7 slides)](Arista_cEOS_Lab_Baseline_2026-12-18.pptx). Earlier control-plane checks recorded all four leaves in MLAG Active state with peer links up, eight established EVPN sessions to the spines, and four Vxlan1 interfaces up. At 16:01, Containerlab reported all six containers as **exited** and Docker refused CLI access. The reason for exit has not been established. The saved baseline does not prove current runtime health.
+[Arista cEOS lab baseline (8 slides)](Arista_cEOS_Lab_Baseline_2026-12-18.pptx). Earlier control-plane checks recorded all four leaves in MLAG Active state with peer links up, eight established EVPN sessions to the spines, and four Vxlan1 interfaces up. At 16:01, Containerlab reported all six containers as **exited** and Docker refused CLI access. The reason for exit has not been established. The saved baseline does not prove current runtime health.
 
 For recovery, resume the existing Codespace and check Docker exit status. Try Containerlab's lifecycle start, then verify all 24 expected Ethernet endpoints (12 links) and rerun protocol and eAPI checks. If interfaces are absent, preserve and verify existing startup configurations and backup before a Containerlab redeploy **without cleanup**. Avoid raw Docker-only restart as proof of fabric recovery. Do not rebuild AVD or discard the saved files during initial recovery.
+
+## December 20 recovery and revalidation
+
+The original secured fabric was recreated using protected startup configurations after lifecycle start restored only management interfaces. Six switches, 12 fabric links, eight EVPN sessions, four Active MLAG leaves, four VXLAN interfaces and six Vault-backed eAPI checks passed. Cross-pod VRF1 diagnostic loopback pings passed in both directions: 10/10 replies, zero loss. See the [dated recovery and validation record](../labs/arista-evpn-mlag/validation-2026-12-20.md) for scope and measured RTTs. The latest evidence is dated, not live status.
 
 ## Published topology and architecture
 
