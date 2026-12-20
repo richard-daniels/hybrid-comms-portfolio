@@ -32,3 +32,8 @@ This is a **working baseline**, not a completed production or end-to-end test. R
 [Arista cEOS lab baseline (7 slides)](Arista_cEOS_Lab_Baseline_2026-12-18.pptx). Earlier control-plane checks recorded all four leaves in MLAG Active state with peer links up, eight established EVPN sessions to the spines, and four Vxlan1 interfaces up. At 16:01, Containerlab reported all six containers as **exited** and Docker refused CLI access. The reason for exit has not been established. The saved baseline does not prove current runtime health.
 
 For recovery, resume the existing Codespace and check Docker exit status. Try Containerlab's lifecycle start, then verify all 24 expected Ethernet endpoints (12 links) and rerun protocol and eAPI checks. If interfaces are absent, preserve and verify existing startup configurations and backup before a Containerlab redeploy **without cleanup**. Avoid raw Docker-only restart as proof of fabric recovery. Do not rebuild AVD or discard the saved files during initial recovery.
+
+## Published topology and architecture
+
+- [Notional spine-leaf architecture PNG](assets/arista-ceos-notional-architecture.png) (baseline slide 2).
+- [Captured topology-only Containerlab YAML and export workflow](https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/arista-evpn-mlag). The six sanitized EOS configurations and AVD variables remain pending export from the original Codespace.

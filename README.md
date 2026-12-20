@@ -20,6 +20,8 @@ The 13-slide public employer brief covers the hybrid communications platform. Sl
 - [Arista cEOS EVPN/MLAG lab baseline (7 slides)](docs/Arista_cEOS_Lab_Baseline_2026-12-18.pptx) — prior control-plane and management verification, current stopped state, recovery and outstanding tests.
 - [Cisco CML dual-WAN lab baseline v2.1 (7 slides)](docs/Cisco_CML_Dual_WAN_Lab_Baseline_v2.1_2026-12-18.pptx) — OSPF primary/backup path selection, observed interruption and portable recovery.
 
+- [Cisco CML v2.1 portable YAML, ten node configuration templates and recovery procedure](labs/cml/dual-wan/v2.1/README.md) — sanitized from the exercised baseline; local credential substitution and repeat validation required.
+- [Arista cEOS topology YAML and lab record](labs/arista-evpn-mlag/README.md) — six-node, twelve-link topology from the terminal record; sanitized AVD configuration export pending.
 
 ## Overview
 
@@ -89,7 +91,7 @@ The diagrams and measurements below represent earlier historical baselines unles
 
 The April 2026 figures are historical observations without a linked configuration revision or test-run record. The failover worksheet lists the measurements needed to reproduce them.
 
-[Download the employer-facing engineering brief (PowerPoint)](docs/hybrid-comms-employer-brief.pptx) for the logical diagram, reference BOM, and reported failover observation.
+[Download the employer-facing engineering brief (PowerPoint)](docs/hybrid-comms-employer-brief.pptx) · [13-page PDF viewing copy](docs/hybrid-comms-employer-brief.pdf) for the logical diagram, reference BOM, and reported failover observation.
 
 [Technical architecture and ADS-B operations](https://richard-daniels.github.io/hybrid-comms-portfolio/technical-reference.html) documents the voice and telemetry paths, example segmentation, and Ansible, Linux/RHEL, and Unix skills.
 
@@ -102,7 +104,10 @@ The thirteen-slide public engineering brief covers the component overview, routi
 - [Public network topology](docs/assets/public-network-topology.png) shows the telephone, amateur radio, private remote access, WAN, and telemetry routes without site-specific addresses or identifiers.
 - [Public equipment inventory](docs/assets/public-equipment-inventory.png) groups equipment and services by role. The graphic uses text for vendor and model names.
 
-These are public adaptations of the detailed private topology and inventory slides.
+- [Arista cEOS EVPN/MLAG notional architecture](docs/assets/arista-ceos-notional-architecture.png) — slide 2 of the approved Arista lab presentation.
+- [Cisco CML enterprise dual-WAN notional architecture](docs/assets/cisco-cml-notional-architecture.png) — slide 2 of the approved Cisco CML lab presentation.
+
+The first two graphics are public adaptations of the detailed private topology and inventory slides. The lab graphics are direct renders of the standalone baseline presentation diagrams.
 
 The public homepage displays the supplied portfolio banner. Earlier banner versions used Simple Icons and Lucide Terminal. The associated [third-party notices](docs/third-party-notices.txt) are retained. The [April 2026 system overview](docs/assets/system_overview.png) shows the overall architecture. The [routing diagram](docs/assets/architecture.png) adds the verified access boundaries.
 

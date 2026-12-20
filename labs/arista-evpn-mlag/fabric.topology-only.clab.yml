@@ -1,0 +1,40 @@
+# Topology transcribed from the 2026-12-18 Codespaces terminal record.
+# This is the 12-link topology prior to addition of startup-config references.
+# It does not include the validated AVD-generated EOS configurations or accounts.
+name: arista-evpn-mlag
+mgmt:
+  network: arista-evpn-mlag-mgmt
+  ipv4-subnet: 172.31.0.0/16
+  ipv4-gw: 172.31.0.1
+topology:
+  defaults:
+    kind: arista_ceos
+    image: ceos:4.34.2F
+    env:
+      CLAB_MGMT_VRF: MGMT
+  nodes:
+    s01:
+      mgmt-ipv4: 172.31.1.1
+    s02:
+      mgmt-ipv4: 172.31.1.2
+    l01:
+      mgmt-ipv4: 172.31.2.1
+    l02:
+      mgmt-ipv4: 172.31.2.2
+    l03:
+      mgmt-ipv4: 172.31.2.3
+    l04:
+      mgmt-ipv4: 172.31.2.4
+  links:
+    - endpoints: ["s01:eth1", "l01:eth1"]
+    - endpoints: ["s02:eth1", "l01:eth2"]
+    - endpoints: ["s01:eth2", "l02:eth1"]
+    - endpoints: ["s02:eth2", "l02:eth2"]
+    - endpoints: ["s01:eth3", "l03:eth1"]
+    - endpoints: ["s02:eth3", "l03:eth2"]
+    - endpoints: ["s01:eth4", "l04:eth1"]
+    - endpoints: ["s02:eth4", "l04:eth2"]
+    - endpoints: ["l01:eth3", "l02:eth3"]
+    - endpoints: ["l01:eth4", "l02:eth4"]
+    - endpoints: ["l03:eth3", "l04:eth3"]
+    - endpoints: ["l03:eth4", "l04:eth4"]

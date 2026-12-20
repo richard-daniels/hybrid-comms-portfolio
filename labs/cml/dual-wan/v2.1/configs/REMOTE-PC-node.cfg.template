@@ -1,0 +1,9 @@
+# Startup configuration
+hostname REMOTE-PC
+
+USERNAME=cisco
+PASSWORD=__CML_REMOTE_PC_PASSWORD__
+
+ip link set eth0 up
+ip addr add 10.20.20.100/24 dev eth0
+ip route replace default via 10.20.20.1 dev eth0

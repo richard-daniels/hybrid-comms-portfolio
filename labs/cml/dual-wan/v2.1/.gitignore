@@ -1,0 +1,2 @@
+# Locally rendered credential-bearing CML exports must never be tracked.
+/local/

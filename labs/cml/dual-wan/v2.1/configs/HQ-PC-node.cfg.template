@@ -1,0 +1,10 @@
+# this is a shell script which will be sourced at boot
+# Startup configuration
+hostname HQ-PC
+
+USERNAME=cisco
+PASSWORD=__CML_HQ_PC_PASSWORD__
+
+ip link set eth0 up
+ip addr add 10.10.10.100/24 dev eth0
+ip route replace default via 10.10.10.1 dev eth0
