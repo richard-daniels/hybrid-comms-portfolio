@@ -1,0 +1,8 @@
+# REFERENCE ONLY: Sanitized lab baseline. Review credential provisioning and environment before use.
+- name: Deploy Configs
+  hosts: AVD_FABRIC
+  gather_facts: false
+  tasks:
+  - name: Deploy Configurations to Devices
+    import_role:
+      name: arista.avd.eos_config_deploy_eapi

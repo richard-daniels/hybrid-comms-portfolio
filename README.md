@@ -21,7 +21,7 @@ The 13-slide public employer brief covers the hybrid communications platform. Sl
 - [Cisco CML dual-WAN lab baseline v2.1 (7 slides)](docs/Cisco_CML_Dual_WAN_Lab_Baseline_v2.1_2026-12-18.pptx) — OSPF primary/backup path selection, observed interruption and portable recovery.
 
 - [Cisco CML v2.1 portable YAML, ten node configuration templates and recovery procedure](labs/cml/dual-wan/v2.1/README.md) — sanitized from the exercised baseline; local credential substitution and repeat validation required.
-- [Arista cEOS topology YAML and lab record](labs/arista-evpn-mlag/README.md) — six-node, twelve-link topology from the terminal record; sanitized AVD configuration export pending.
+- [Arista cEOS configuration baseline and topology](labs/arista-evpn-mlag/README.md) — reviewed six EOS templates, full Containerlab YAML, inventory, AVD variables and playbooks; sanitized reference-only export.
 
 ## Overview
 

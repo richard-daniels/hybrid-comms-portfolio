@@ -36,4 +36,4 @@ For recovery, resume the existing Codespace and check Docker exit status. Try Co
 ## Published topology and architecture
 
 - [Notional spine-leaf architecture PNG](assets/arista-ceos-notional-architecture.png) (baseline slide 2).
-- [Captured topology-only Containerlab YAML and export workflow](https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/arista-evpn-mlag). The six sanitized EOS configurations and AVD variables remain pending export from the original Codespace.
+- [Reviewed sanitized EOS and AVD configuration baseline](../labs/arista-evpn-mlag/baseline-2026-12-18/README.md). Published December 20, 2026: six device templates, full Containerlab topology with relative startup paths, Ansible inventory, group variables and build/deploy/validation playbooks. The export was reviewed against the recorded topology; it is reference-only, not a newly validated deployment.

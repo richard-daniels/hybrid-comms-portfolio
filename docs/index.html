@@ -88,7 +88,7 @@
       </figure>
       <figure aria-labelledby="arista-notional-caption">
         <a href="assets/arista-ceos-notional-architecture.png" aria-label="Open full-size Arista cEOS EVPN MLAG fabric with two spines, four leaves, eight uplinks and four MLAG peer links"><img src="assets/arista-ceos-notional-architecture.png" width="1280" height="720" loading="lazy" alt="Arista cEOS EVPN MLAG fabric with two spines, four leaves, eight uplinks and four MLAG peer links"></a>
-        <figcaption id="arista-notional-caption"><strong>Arista cEOS EVPN/MLAG notional architecture — two spines, four leaves and 12 links.</strong> Control-plane baseline; endpoint forwarding and restart validation remain open. <a href="Arista_cEOS_Lab_Baseline_2026-12-18.pptx">Baseline PowerPoint</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/arista-evpn-mlag">Topology YAML and lab record</a>.</figcaption>
+        <figcaption id="arista-notional-caption"><strong>Arista cEOS EVPN/MLAG notional architecture — two spines, four leaves and 12 links.</strong> Control-plane baseline; endpoint forwarding and restart validation remain open. <a href="Arista_cEOS_Lab_Baseline_2026-12-18.pptx">Baseline PowerPoint</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/arista-evpn-mlag">Topology YAML, EOS templates and AVD source</a>.</figcaption>
       </figure>
       <figure aria-labelledby="cml-notional-caption">
         <a href="assets/cisco-cml-notional-architecture.png" aria-label="Open full-size Cisco dual-WAN lab with HQ and remote clients, switches and firewalls, edge routers, ISP-A primary and ISP-B backup"><img src="assets/cisco-cml-notional-architecture.png" width="1280" height="720" loading="lazy" alt="Cisco dual-WAN lab with HQ and remote clients, switches and firewalls, edge routers, ISP-A primary and ISP-B backup"></a>
@@ -102,7 +102,7 @@
       <h3>Configuration templates and topology files</h3>
       <ul>
         <li><strong>Cisco CML dual-WAN v2.1:</strong> <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/cml/dual-wan/v2.1">ten device templates and recovery instructions</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/cml/dual-wan/v2.1/Cisco-Enterprise-Dual-WAN-Lab-v2.1-Portable.template.yaml">portable CML YAML</a>. Sanitized from the independently tested baseline; local credential substitution and repeat validation required.</li>
-        <li><strong>Arista cEOS EVPN/MLAG:</strong> <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/arista-evpn-mlag">topology record and export instructions</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/arista-evpn-mlag/fabric.topology-only.clab.yml">Containerlab topology YAML</a>. Six nodes and twelve links from the tested topology; sanitized AVD/device configs pending export and review.</li>
+        <li><strong>Arista cEOS EVPN/MLAG:</strong> <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/arista-evpn-mlag">reviewed EOS templates, inventory, AVD variables and playbooks</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/arista-evpn-mlag/baseline-2026-12-18/fabric.clab.yml">Containerlab topology YAML</a>. Six nodes and twelve links match the recorded topology. Sanitized configuration reference only; not deployable as-is.</li>
       </ul>
     </section>
   </main>

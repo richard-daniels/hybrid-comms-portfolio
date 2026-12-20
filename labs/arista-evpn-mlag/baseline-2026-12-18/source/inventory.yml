@@ -1,0 +1,35 @@
+# REFERENCE ONLY: Sanitized lab baseline. Review credential provisioning and environment before use.
+all:
+  children:
+    AVD_FABRIC:
+      children:
+        AVD_FABRIC_SPINES:
+          vars:
+            type: spine
+          hosts:
+            s01:
+              ansible_host: 172.31.1.1
+            s02:
+              ansible_host: 172.31.1.2
+        AVD_FABRIC_LEAFS:
+          vars:
+            type: l3leaf
+          children:
+            pod0:
+              hosts:
+                l01:
+                  ansible_host: 172.31.2.1
+                l02:
+                  ansible_host: 172.31.2.2
+            pod1:
+              hosts:
+                l03:
+                  ansible_host: 172.31.2.3
+                l04:
+                  ansible_host: 172.31.2.4
+    AVD_FABRIC_ENDPOINTS:
+      children:
+        AVD_FABRIC_LEAFS: null
+    AVD_FABRIC_TENANTS:
+      children:
+        AVD_FABRIC_LEAFS: null

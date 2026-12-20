@@ -1,0 +1,30 @@
+# REFERENCE ONLY: Sanitized lab baseline. Review credential provisioning and environment before use.
+mgmt_gateway: 172.31.0.1
+mgmt_interface: Management0
+dns_settings:
+  domain: avd.lab
+  servers:
+  - ip_address: 8.8.8.8
+    vrf: MGMT
+management_eapi:
+  enabled: true
+  enable_http: false
+  enable_https: true
+  vrfs:
+  - name: MGMT
+    enabled: true
+ntp_settings:
+  server_vrf: use_mgmt_interface_vrf
+  servers:
+  - name: time.google.com
+  - name: time.windows.com
+  - name: time.apple.com
+ansible_user: arista
+ansible_network_os: arista.eos.eos
+ansible_become: true
+ansible_become_method: enable
+ansible_connection: httpapi
+ansible_httpapi_port: 443
+ansible_httpapi_use_ssl: true
+ansible_httpapi_validate_certs: false
+ansible_python_interpreter: /workspaces/network-lab-codespaces/.venv/bin/python

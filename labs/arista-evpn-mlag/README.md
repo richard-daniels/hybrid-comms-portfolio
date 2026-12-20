@@ -1,18 +1,23 @@
-# Arista cEOS EVPN/MLAG topology baseline
+# Arista cEOS EVPN/MLAG lab baseline
 
-**Source:** December 18, 2026 Codespaces terminal record of `/workspaces/arista-codespaces-v1/fabric.clab.yml`. The [topology-only YAML](fabric.topology-only.clab.yml) preserves the six cEOS 4.34.2F nodes, management addressing, eight spine-to-leaf connections and four MLAG peer connections (12 links). The management subnet is lab-only.
+**Platform:** cEOSLab 4.34.2F · Containerlab · Ansible · Arista Validated Designs.
 
-The observed fabric later used AVD-generated startup configurations. This captured YAML is the topology **before** startup paths were activated; it is not a complete recreation of the tested configuration and should not be deployed as if it were the final baseline. The six sanitized intended/startup configurations and AVD source variables are pending export from the existing Codespace. No Vault file, local credential, password hash, image tarball or recovery snapshot is included.
+## Published artifacts
+
+- [Reviewed December 18 baseline — six EOS configuration templates, inventory, AVD inputs and playbooks](baseline-2026-12-18/README.md).
+- [Full sanitized Containerlab topology YAML](baseline-2026-12-18/fabric.clab.yml) with six relative startup-config references.
+- [Original topology-only YAML](fabric.topology-only.clab.yml) captured before the startup configuration references were activated; retained for provenance.
+- [Standalone baseline PowerPoint (7 slides)](../../docs/Arista_cEOS_Lab_Baseline_2026-12-18.pptx), with a notional architecture diagram.
+
+The actual sanitized export from the original Codespace was reviewed on December 20, 2026. All six nodes, 12 links and management IPs match the recorded baseline. No passwords, Vault files, recovery snapshots, logs or firmware image are included. **Reference templates only: do not deploy as-is.**
 
 ## Evidence and limitations
 
 - Four leaves reported MLAG Active, consistent peer configuration and up peer links.
 - Eight leaf-to-spine EVPN sessions were established; Vxlan1 was up on all leaves.
 - Six eAPI hostname checks passed after credential synchronization.
-- Endpoint forwarding, a clean AVD rebuild/redeploy and restart recovery are not established. The latest recorded inspection at 16:01 showed six exited containers.
+- Endpoint forwarding, a clean AVD rebuild/redeploy and restart recovery are not established. The latest recorded inspection at 16:01 on December 18 showed six exited containers.
 
-See the [standalone baseline presentation](../../docs/Arista_cEOS_Lab_Baseline_2026-12-18.pptx) and the portfolio's notional architecture diagram for the verified design and limits.
+## Exporting a future baseline
 
-## Exporting the existing baseline
-
-The [read-only sanitized export helper](export-sanitized.py) reads only the selected intended device configs, topology, inventory, group variables and playbooks in the original Codespace. Review the generated ZIP before sharing. Do not deploy it or commit it directly; the templates require a second configuration and credential review.
+The [read-only sanitized export helper](export-sanitized.py) selects intended device configs, topology, inventory, group variables and playbooks in the original Codespace. Review every future ZIP for credentials and configuration consistency before sharing or committing it. Do not deploy the sanitized export.
