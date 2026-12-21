@@ -13,6 +13,15 @@ IT | Network & Systems Integration Engineer | SATCOM | Secure Communications | R
 December 21 closeout: 6/6 switches, 12/12 inter-switch links, 2/2 active MLAG domains, 10/10 unique IPv4 BGP sessions, 8/8 EVPN sessions and 6/6 startup-config SHA-256 matches. Direct underlay ICMP returned 24/24 replies (0% loss) on the earlier recovered deployment. Repeatable start/stop was validated on the existing four-core Codespace. End-to-end VXLAN host forwarding and failover remain untested. December 20 evidence separately includes 6/6 eAPI hostname checks, 4/4 Vxlan1 interfaces up, and 10/10 bidirectional cross-pod VRF1 diagnostic loopback replies. See the [December 21 closeout](labs/arista-evpn-mlag/validation-2026-12-21.md) and [December 20 evidence](labs/arista-evpn-mlag/validation-2026-12-20.md).
 
 
+### Operator procedures and hosted CloudVision learning
+
+- [Device access](labs/arista-evpn-mlag/device-access-runbook.md) and [backup/rollback](labs/arista-evpn-mlag/backup-and-rollback-runbook.md).
+- [Arista Community Labs and original Codespaces](labs/arista-evpn-mlag/arista-community-labs.md).
+- [Hosted CloudVision training design](labs/arista-evpn-mlag/cloudvision-integration-design.md) and [separate-environment architecture diagram](labs/arista-evpn-mlag/cloudvision-architecture.md).
+- [Repository validation correction](labs/arista-evpn-mlag/repository-validation-2026-12-21.md).
+
+CloudVision is planned for Arista-hosted lab exercises only, not the independent Containerlab fabric. No change to EOS, topology or presentation artifacts is required.
+
 ## Standalone network lab baselines
 
 The 14-slide public employer brief covers the hybrid communications platform. Slide 13 integrates the operational network, Cisco CML dual-WAN baseline, and Arista cEOS EVPN/MLAG fabric as separate validation environments in a notional architecture. Slide 14 presents the December 21 control-plane and lifecycle closeout, with December 20 diagnostic loopback evidence retained separately. The full December 21 closeout is linked above. The following standalone PowerPoints use a common dark-navy, teal and Calibri design, and each includes a notional architecture diagram.

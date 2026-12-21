@@ -18,6 +18,16 @@ December 21 closeout: 6/6 switches, 12/12 inter-switch links, 2/2 active MLAG do
 - [December 21 validation and detailed runbook](validation-2026-12-21.md).
 - [Lifecycle helper](lab-lifecycle.sh) for a pre-authorized, credential-provisioned local topology; do not apply it to the sanitized export.
 
+## Operations and hosted CloudVision learning
+
+- [Device access runbook](device-access-runbook.md): EOS console, eAPI and readiness.
+- [Backup and rollback runbook](backup-and-rollback-runbook.md): preserved startup configurations, recovery and an untested per-switch rollback procedure.
+- [Arista Community Labs and original Codespaces](arista-community-labs.md).
+- [CloudVision hosted-lab training design](cloudvision-integration-design.md) and [management architecture diagram](cloudvision-architecture.md).
+- [Repository validation correction](repository-validation-2026-12-21.md): formatting-only correction and verified private CI pass.
+
+CloudVision is reserved for authorized Arista-hosted labs; CVP/CVaaS is not deployed on or connected to the independent four-core Containerlab environment. The existing fabric, configurations and presentation baseline remain unchanged.
+
 ## Earlier evidence and limitations
 
 - Four leaves reported MLAG Active, consistent peer configuration and up peer links.
