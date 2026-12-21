@@ -17,7 +17,7 @@ December 21 closeout: 6/6 switches, 12/12 inter-switch links, 2/2 active MLAG do
 
 The 14-slide public employer brief covers the hybrid communications platform. Slide 13 integrates the operational network, Cisco CML dual-WAN baseline, and Arista cEOS EVPN/MLAG fabric as separate validation environments in a notional architecture. Slide 14 records the December 20 recovery and forwarding checks (historical presentation snapshot). The December 21 closeout is linked above. The following standalone PowerPoints use a common dark-navy, teal and Calibri design, and each includes a notional architecture diagram.
 
-- [Arista cEOS EVPN/MLAG lab baseline (8 slides)](docs/Arista_cEOS_Lab_Baseline_2026-12-18.pptx) — December 18 baseline and December 20 recovery, protocol, management and tenant loopback validation.
+- [Arista cEOS EVPN/MLAG lab baseline (8 slides)](docs/Arista_cEOS_Lab_Baseline_2026-12-18.pptx) — December 18 historical baseline and December 21 control-plane/lifecycle closeout, with December 20 diagnostic loopback evidence retained.
 - [Cisco CML dual-WAN lab baseline v2.1 (7 slides)](docs/Cisco_CML_Dual_WAN_Lab_Baseline_v2.1_2026-12-18.pptx) — OSPF primary/backup path selection, observed interruption and portable recovery.
 
 - [Cisco CML v2.1 portable YAML, ten node configuration templates and recovery procedure](labs/cml/dual-wan/v2.1/README.md) — sanitized from the exercised baseline; local credential substitution and repeat validation required.

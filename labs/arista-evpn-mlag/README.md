@@ -7,7 +7,7 @@
 - [Reviewed December 18 baseline — six EOS configuration templates, inventory, AVD inputs and playbooks](baseline-2026-12-18/README.md).
 - [Full sanitized Containerlab topology YAML](baseline-2026-12-18/fabric.clab.yml) with six relative startup-config references.
 - [Original topology-only YAML](fabric.topology-only.clab.yml) captured before the startup configuration references were activated; retained for provenance.
-- [Standalone baseline PowerPoint (8 slides)](../../docs/Arista_cEOS_Lab_Baseline_2026-12-18.pptx), with a notional architecture diagram.
+- [Standalone baseline PowerPoint (8 slides)](../../docs/Arista_cEOS_Lab_Baseline_2026-12-18.pptx), updated for the December 21 closeout, with a notional architecture diagram.
 
 The actual sanitized export from the original Codespace was reviewed on December 20, 2026. All six nodes, 12 links and management IPs match the recorded baseline. No passwords, Vault files, recovery snapshots, logs or firmware image are included. **Reference templates only: do not deploy as-is.**
 
