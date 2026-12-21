@@ -11,7 +11,14 @@
 
 The actual sanitized export from the original Codespace was reviewed on December 20, 2026. All six nodes, 12 links and management IPs match the recorded baseline. No passwords, Vault files, recovery snapshots, logs or firmware image are included. **Reference templates only: do not deploy as-is.**
 
-## Evidence and limitations
+## December 21 engineering closeout
+
+December 21 closeout: 6/6 switches, 12/12 inter-switch links, 2/2 active MLAG domains, 10/10 unique IPv4 BGP sessions, 8/8 EVPN sessions and 6/6 startup-config SHA-256 matches. Direct underlay ICMP returned 24/24 replies (0% loss) on the earlier recovered deployment. Repeatable start/stop was validated on the existing four-core Codespace. End-to-end VXLAN host forwarding and failover remain untested. December 20 evidence separately includes 6/6 eAPI hostname checks, 4/4 Vxlan1 interfaces up, and 10/10 bidirectional cross-pod VRF1 diagnostic loopback replies.
+
+- [December 21 validation and detailed runbook](validation-2026-12-21.md).
+- [Lifecycle helper](lab-lifecycle.sh) for a pre-authorized, credential-provisioned local topology; do not apply it to the sanitized export.
+
+## Earlier evidence and limitations
 
 - Four leaves reported MLAG Active, consistent peer configuration and up peer links.
 - Eight leaf-to-spine EVPN sessions were established; Vxlan1 was up on all leaves.

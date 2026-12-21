@@ -34,3 +34,9 @@ The endpoint source defines interfaces Ethernet10/Ethernet20 for hosts that are 
 ## Recorded evidence versus open tests
 
 On December 18, six eAPI hostname checks succeeded, four MLAG leaves were Active, eight leaf-to-spine EVPN sessions were established and four Vxlan1 interfaces were up. At the later 16:01 inspection all six containers were exited. On December 20 the original secured Codespace passed container recreation, all 12 links and repeated EVPN, MLAG, VXLAN and eAPI checks; cross-pod VRF1 diagnostic loopbacks returned 10/10 replies with zero loss. See the [dated recovery and validation record](../validation-2026-12-20.md). The export review does not establish that the sanitized templates are deployable; host-to-host forwarding, clean AVD regeneration and full ANTA remain open.
+
+## December 21 review and lifecycle supplement
+
+December 21 closeout: 6/6 switches, 12/12 inter-switch links, 2/2 active MLAG domains, 10/10 unique IPv4 BGP sessions, 8/8 EVPN sessions and 6/6 startup-config SHA-256 matches. Direct underlay ICMP returned 24/24 replies (0% loss) on the earlier recovered deployment. Repeatable start/stop was validated on the existing four-core Codespace. End-to-end VXLAN host forwarding and failover remain untested.
+
+The six published EOS templates retain their sanitized device settings, which match the observed interface addressing and BGP peer assignments. The live configurations matched the separate pre-recovery backups, not these sanitized files. Credentials and BGP authentication must remain locally provisioned outside Git. The [latest closeout](../validation-2026-12-21.md) and [lifecycle helper](../lab-lifecycle.sh) describe the revised deployment and manual checks; verification of a fresh AVD rebuild from the sanitized inputs remains deferred.

@@ -1,4 +1,6 @@
 # REFERENCE ONLY: Sanitized lab baseline. Review credential provisioning and environment before use.
+# 2026-12-21: 12-link topology unchanged; see validation-2026-12-21.md and lab-lifecycle.sh in the lab root.
+# Secured Codespace start: --max-workers 6 --skip-post-deploy; verify EOS readiness manually.
 name: arista-evpn-mlag
 mgmt:
   network: arista-evpn-mlag-mgmt

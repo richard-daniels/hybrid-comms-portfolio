@@ -1,4 +1,6 @@
 # Topology transcribed from the 2026-12-18 Codespaces terminal record.
+# 2026-12-21: 12-link topology unchanged; see validation-2026-12-21.md and lab-lifecycle.sh in the lab root.
+# Secured Codespace start: --max-workers 6 --skip-post-deploy; verify EOS readiness manually.
 # This is the 12-link topology prior to addition of startup-config references.
 # It does not include the validated AVD-generated EOS configurations or accounts.
 name: arista-evpn-mlag

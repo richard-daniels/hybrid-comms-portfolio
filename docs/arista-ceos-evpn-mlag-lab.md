@@ -41,3 +41,9 @@ The original secured fabric was recreated using protected startup configurations
 
 - [Notional spine-leaf architecture PNG](assets/arista-ceos-notional-architecture.png) (baseline slide 2).
 - [Reviewed sanitized EOS and AVD configuration baseline](../labs/arista-evpn-mlag/baseline-2026-12-18/README.md). Published December 20, 2026: six device templates, full Containerlab topology with relative startup paths, Ansible inventory, group variables and build/deploy/validation playbooks. The export was reviewed against the recorded topology; it is reference-only, not a newly validated deployment.
+
+## December 21 acceptance and repeatable lifecycle
+
+December 21 closeout: 6/6 switches, 12/12 inter-switch links, 2/2 active MLAG domains, 10/10 unique IPv4 BGP sessions, 8/8 EVPN sessions and 6/6 startup-config SHA-256 matches. Direct underlay ICMP returned 24/24 replies (0% loss) on the earlier recovered deployment. Repeatable start/stop was validated on the existing four-core Codespace. End-to-end VXLAN host forwarding and failover remain untested. December 20 evidence separately includes 6/6 eAPI hostname checks, 4/4 Vxlan1 interfaces up, and 10/10 bidirectional cross-pod VRF1 diagnostic loopback replies.
+
+See [December 21 validation and runbook](../labs/arista-evpn-mlag/validation-2026-12-21.md). For the secured lab, deploy with six workers and skip post-deploy; allow 8–10 minutes, then verify CLI readiness and control-plane state manually. Stop by destroying the lab without cleanup; the graceful option stalled in this environment. Do not deploy the sanitized configuration reference as-is. The 18 December topology image remains correct; its date is retained for provenance.
