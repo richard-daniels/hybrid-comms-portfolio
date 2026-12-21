@@ -1,7 +1,9 @@
 # Arista EVPN-MLAG Fabric — Engineering Validation and Closeout
 
-**Validation date:** December 21, 2026  
-**Scope:** Six-switch virtual fabric, infrastructure recovery, control-plane acceptance, and repeatable lab lifecycle  
+**Validation date:** December 21, 2026
+
+**Scope:** Six-switch virtual fabric, infrastructure recovery, control-plane acceptance, and repeatable lab lifecycle
+
 **Disposition:** Phase complete — infrastructure and control plane accepted with observations; end-to-end overlay forwarding and resilience tests deferred.
 
 ## Executive summary
