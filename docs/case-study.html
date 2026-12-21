@@ -14,7 +14,7 @@
   <header class="bar">
     <nav class="shell" aria-label="Main navigation">
       <a class="brand" href="./"><span>RD</span> Engineering Portfolio</a>
-      <div class="nav-links"><a href="#architecture">Architecture</a><a href="#bom">Equipment</a><a href="#validation">Validation</a></div>
+      <div class="nav-links"><a href="#architecture">Architecture</a><a href="#multi-region-ipv6">IPv6 transport</a><a href="#bom">Equipment</a><a href="#validation">Validation</a></div>
     </nav>
   </header>
   <main class="shell" id="main">
@@ -47,6 +47,23 @@
         <li><strong>Operations:</strong> Git, Ansible, configuration review, security registers and change-controlled deployment.</li>
       </ul>
       <p>Operator-reported lab regression checks passed for the approved voice, conferencing and external video paths. Automated configuration reconciliation and disaster-recovery validation remain pending. See the <a href="lab-artifacts.html#december-validation">December validation summary</a>.</p>
+    </section>
+    <section class="project" id="multi-region-ipv6" aria-labelledby="ipv6-title">
+      <h2 id="ipv6-title">Multi-region IPv6 transport and reboot recovery</h2>
+      <p><strong>Engineering objective:</strong> Enable the Tokyo cloud node to use its designated public IPv6 address through the Toronto node while preserving its native internet connectivity.</p>
+      <div class="flow">
+        <h3>Transport design</h3>
+        <ol class="path" aria-label="Source-preserving IPv6 transport path"><li>Tokyo cloud node</li><li>WireGuard over Tailscale</li><li>Toronto cloud node</li><li>Public IPv6 network</li></ol>
+        <p>Source-preserving IPv6 forwarding and policy-based routing maintain the intended address and path. Systemd-managed WireGuard services and explicit startup ordering support persistent address assignment and recovery.</p>
+      </div>
+      <h3>Observed verification — December 2026</h3>
+      <ul>
+        <li>Controlled reboots of both regional nodes passed post-startup verification.</li>
+        <li>Encrypted tunnel services and routing recovered.</li>
+        <li>The remote public IPv6 address was restored; source-bound outbound IPv6 connectivity was confirmed.</li>
+      </ul>
+      <p><strong>Test scope:</strong> These observations establish reboot recovery and the exercised IPv6 path only. General application availability and network failover performance were not established. Public operational addresses and credentials remain withheld.</p>
+      <p><a href="https://github.com/richard-daniels/hybrid-comms-portfolio#december-2026--multi-region-ipv6-transport-validation">Read the repository evidence</a> · <a href="./#case-studies">Return to featured case studies</a></p>
     </section>
     <section class="project" id="bom">
       <h2>Reference bill of materials</h2>

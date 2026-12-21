@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Rich Daniels’ personal portfolio for amateur radio and independent telecommunications projects.">
+  <meta name="description" content="Rich Daniels’ independent network and systems engineering portfolio: Cisco enterprise WAN, Arista EVPN/VXLAN, multi-region IPv6 transport, and hybrid communications integration.">
   <title>Rich Daniels | IT, Network &amp; Systems Integration</title>
   <link rel="stylesheet" href="style.css">
   <!-- Cloudflare Web Analytics -->
@@ -16,8 +16,9 @@
     <nav class="shell" aria-label="Main navigation">
       <a class="brand" href="#home"><span>RD</span> Engineering Portfolio</a>
       <div class="nav-links">
-        <a href="#expertise">Expertise</a>
-        <a href="#project">Project</a>
+        <a href="#expertise">Skills &amp; validation</a>
+        <a href="#case-studies">Case studies</a>
+        <a href="#project">Hybrid platform</a>
         <a href="#asset-credits">Asset credits</a>
         <a href="https://github.com/richard-daniels">GitHub profile</a>
       </div>
@@ -29,19 +30,64 @@
         <a href="assets/banner.png?v=20261220" aria-label="Open the full-resolution engineering portfolio banner"><img src="assets/banner.png?v=20261220" alt="Rich Daniels — IT, network and systems integration, SATCOM, secure communications and RF; wireless, VoIP, networks, SDR, cloud services and automation with Ansible, Linux/RHEL and Unix." width="1838" height="856"></a>
       </div>
       <div class="intro">
-        <div><h1 id="name">Rich Daniels</h1><p class="role">IT | Network &amp; Systems Integration Engineer | SATCOM | Secure Communications | RF</p><p></p></div>
+        <div><h1 id="name">Rich Daniels</h1><p class="role">IT | Network &amp; Systems Integration Engineer | SATCOM | Secure Communications | RF</p></div>
         <div>
-          <h2>Amateur Radio &amp; Independent Telecommunications Projects</h2>
-          <p>I explore radio, digital voice, software-defined radio, and IP networking through personal projects and lab experiments.</p>
+          <h2>Independent network &amp; systems engineering</h2>
+          <p>Hands-on projects in enterprise routing, resilient IP transport, network automation, amateur radio, digital voice and telecommunications integration.</p>
+          <p class="hero-links"><a href="#case-studies">Explore engineering case studies</a> · <a href="hybrid-comms-employer-brief.pdf">14-page engineering brief (PDF)</a></p>
         </div>
       </div>
     </section>
-    <section id="expertise" aria-labelledby="expertise-title">
-      <h2 id="expertise-title">Engineering focus</h2>
-      <ul class="focus">
-        <li>RF &amp; wireless</li><li>VoIP &amp; unified communications</li><li>Network architecture</li>
-        <li>Automation · Ansible, Linux / RHEL, Unix</li><li>SDR &amp; IoT</li><li>Satellite communications</li><li>Cloud integration</li>
-      </ul>
+    <section id="expertise" class="project employer-overview" aria-labelledby="expertise-title">
+      <h2 id="expertise-title">60-second technical overview</h2>
+      <p>Independent engineering projects demonstrating design, configuration, integration, troubleshooting, recovery and evidence-based verification.</p>
+      <dl class="skills-grid">
+        <div><dt>Enterprise networking</dt><dd>Cisco IOS, OSPF, VLANs, routing and dual-WAN failover.</dd></div>
+        <div><dt>Data-center networking</dt><dd>Arista EOS, IPv4 BGP, EVPN, VXLAN, MLAG and leaf-spine architecture.</dd></div>
+        <div><dt>IP transport &amp; clouds</dt><dd>IPv6, WireGuard, Tailscale, policy-based routing and multi-region cloud integration.</dd></div>
+        <div><dt>Network automation</dt><dd>Ansible, Arista AVD, Containerlab, Cisco CML, Linux/RHEL and Unix.</dd></div>
+        <div><dt>Systems engineering</dt><dd>Technical baselines, configuration management, verification, change control, backup and recovery.</dd></div>
+        <div><dt>Communications integration</dt><dd>SATCOM, RF and wireless, SIP/VoIP, unified communications, SDR and IoT.</dd></div>
+      </dl>
+      <p class="overview-links"><a href="hybrid-comms-employer-brief.pdf">View the employer brief (PDF)</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio#readme">Explore the public GitHub repository</a></p>
+    </section>
+    <section id="case-studies" aria-labelledby="case-studies-title">
+      <h2 id="case-studies-title">Featured engineering case studies</h2>
+      <div class="case-grid">
+        <article class="case-card" aria-labelledby="case-cisco">
+          <h3 id="case-cisco">Cisco CML enterprise dual-WAN</h3>
+          <p class="case-scope">OSPF routing, primary/backup WAN paths and portable configuration recovery.</p>
+          <div class="case-result"><strong>8/8</strong><span>cross-site ICMP replies before failover</span></div>
+          <p>Ten-node lab; two FULL OSPF neighbors. Controlled link shutdown selected the backup path, and restoration returned traffic to the primary.</p>
+          <p class="case-limit">Observed six missed ICMP replies during transition; not a formal convergence benchmark.</p>
+          <div class="case-links">
+            <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/cml/dual-wan/v2.1">Test results &amp; configuration templates</a>
+            <a href="Cisco_CML_Dual_WAN_Lab_Baseline_v2.1_2026-12-18.pptx">Architecture &amp; baseline PowerPoint</a>
+          </div>
+        </article>
+        <article class="case-card" aria-labelledby="case-arista">
+          <h3 id="case-arista">Arista cEOS EVPN/MLAG fabric</h3>
+          <p class="case-scope">BGP, EVPN/VXLAN, MLAG, AVD and Containerlab recovery.</p>
+          <div class="case-result"><strong>12/12</strong><span>inter-switch links restored</span></div>
+          <p>Six switches, 10 IPv4 BGP sessions, eight EVPN sessions, two active MLAG domains and 24/24 direct underlay replies on the earlier recovered run. Repeatable lab lifecycle verified.</p>
+          <p class="case-limit">Host-to-host VXLAN and failover remain deferred. December 20 diagnostic loopback checks are documented separately.</p>
+          <div class="case-links">
+            <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/arista-evpn-mlag/validation-2026-12-21.md">Validation &amp; recovery record</a>
+            <a href="Arista_cEOS_Lab_Baseline_2026-12-18.pptx">Architecture &amp; baseline PowerPoint</a>
+          </div>
+        </article>
+        <article class="case-card" aria-labelledby="case-ipv6">
+          <h3 id="case-ipv6">Multi-region IPv6 transport</h3>
+          <p class="case-scope">Toronto–Tokyo cloud networking, encrypted overlay and source-preserving routing.</p>
+          <div class="case-result"><strong>2/2</strong><span>cloud nodes recovered after reboot</span></div>
+          <p>WireGuard over Tailscale, policy-based routing and systemd startup ordering restored the exercised IPv6 path and public address assignment.</p>
+          <p class="case-limit">Verified reboot recovery and source-bound IPv6 reachability; not general application availability or failover performance.</p>
+          <div class="case-links">
+            <a href="case-study.html#multi-region-ipv6">Design &amp; verification summary</a>
+            <a href="https://github.com/richard-daniels/hybrid-comms-portfolio#december-2026--multi-region-ipv6-transport-validation">Repository evidence</a>
+          </div>
+        </article>
+      </div>
     </section>
     <section id="project" class="project" aria-labelledby="project-title">
       <div class="project-intro">

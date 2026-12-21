@@ -8,6 +8,18 @@
 IT | Network & Systems Integration Engineer | SATCOM | Secure Communications | RF<br>
 
 
+## 60-second engineering overview
+
+This independent portfolio demonstrates network architecture, resilient IP transport, systems integration, automation and verification. Start with the [employer-facing portfolio](https://richard-daniels.github.io/hybrid-comms-portfolio/#case-studies) or the [14-page engineering brief (PDF)](docs/hybrid-comms-employer-brief.pdf).
+
+| Featured engineering case study | Demonstrated result |
+| --- | --- |
+| [Cisco CML enterprise dual-WAN](labs/cml/dual-wan/v2.1/README.md) | Ten-node topology, two FULL OSPF neighbors, 8/8 bidirectional cross-site ICMP replies in the recorded baseline; controlled backup-path selection and restoration. Six missed replies were observed during the transition, not a formal convergence measurement. |
+| [Arista cEOS EVPN/MLAG fabric](labs/arista-evpn-mlag/validation-2026-12-21.md) | Six switches, 12/12 inter-switch links, 10 IPv4 BGP sessions, eight EVPN sessions, two active MLAG domains, 24/24 direct underlay replies on the earlier recovered run and verified lifecycle. Host-to-host VXLAN and failover remain deferred. |
+| [Multi-region IPv6 transport](#december-2026--multi-region-ipv6-transport-validation) | Toronto–Tokyo WireGuard-over-Tailscale transport, source-preserving routing and successful recovery of both cloud nodes after controlled reboot. Verification covers the exercised IPv6 path, not general service availability. |
+
+**Technical skills:** Cisco IOS, OSPF, VLANs, Arista EOS, BGP EVPN/VXLAN, MLAG, IPv6, policy-based routing, Ansible/AVD, Containerlab, CML, Linux/RHEL, Unix, cloud infrastructure, satellite communications, RF, SIP/VoIP and systems integration. The project records distinguish observed test outcomes from deferred work.
+
 ## December 2026 — Arista cEOS EVPN/MLAG Codespaces Lab
 
 December 21 closeout: 6/6 switches, 12/12 inter-switch links, 2/2 active MLAG domains, 10/10 unique IPv4 BGP sessions, 8/8 EVPN sessions and 6/6 startup-config SHA-256 matches. Direct underlay ICMP returned 24/24 replies (0% loss) on the earlier recovered deployment. Repeatable start/stop was validated on the existing four-core Codespace. End-to-end VXLAN host forwarding and failover remain untested. December 20 evidence separately includes 6/6 eAPI hostname checks, 4/4 Vxlan1 interfaces up, and 10/10 bidirectional cross-pod VRF1 diagnostic loopback replies. See the [December 21 closeout](labs/arista-evpn-mlag/validation-2026-12-21.md) and [December 20 evidence](labs/arista-evpn-mlag/validation-2026-12-20.md).
