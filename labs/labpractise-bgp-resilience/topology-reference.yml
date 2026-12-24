@@ -1,0 +1,104 @@
+# Reference only: manually reproduce in BYO Lab; not an importable platform format.
+name: ENG-MULTIVENDOR-BGP-RESILIENCE-V1
+nodes:
+  isp-a:
+    platform: cisco_ios
+    data_ports: 4
+  isp-b:
+    platform: cisco_ios
+    data_ports: 4
+  core-01:
+    platform: cisco_ios
+    data_ports: 4
+  core-02:
+    platform: cisco_ios
+    data_ports: 4
+  edge-01:
+    platform: arista_eos
+    data_ports: 4
+  edge-02:
+    platform: arista_eos
+    data_ports: 4
+  client-01:
+    platform: linux
+    data_ports: 1
+  client-02:
+    platform: linux
+    data_ports: 1
+  remote-server:
+    platform: linux
+    data_ports: 1
+  ansible-01:
+    platform: ansible
+    data_ports: 0
+links:
+  - endpoints:
+      - device: isp-a
+        interface: Ethernet0/1
+        address: 10.10.0.1/30
+      - device: isp-b
+        interface: Ethernet0/1
+        address: 10.10.0.2/30
+  - endpoints:
+      - device: isp-a
+        interface: Ethernet0/3
+        address: 10.10.0.5/30
+      - device: edge-01
+        interface: Ethernet1
+        address: 10.10.0.6/30
+  - endpoints:
+      - device: isp-b
+        interface: Ethernet0/2
+        address: 10.10.0.9/30
+      - device: edge-02
+        interface: Ethernet1
+        address: 10.10.0.10/30
+  - endpoints:
+      - device: edge-01
+        interface: Ethernet2
+        address: 10.10.0.13/30
+      - device: edge-02
+        interface: Ethernet2
+        address: 10.10.0.14/30
+  - endpoints:
+      - device: edge-01
+        interface: Ethernet3
+        address: 10.10.0.17/30
+      - device: core-01
+        interface: Ethernet0/1
+        address: 10.10.0.18/30
+  - endpoints:
+      - device: edge-02
+        interface: Ethernet3
+        address: 10.10.0.21/30
+      - device: core-02
+        interface: Ethernet0/1
+        address: 10.10.0.22/30
+  - endpoints:
+      - device: core-01
+        interface: Ethernet0/2
+        address: 10.10.0.25/30
+      - device: core-02
+        interface: Ethernet0/2
+        address: 10.10.0.26/30
+  - endpoints:
+      - device: core-01
+        interface: Ethernet0/3
+        address: 10.10.101.1/24
+      - device: client-01
+        interface: eth1
+        address: 10.10.101.10/24
+  - endpoints:
+      - device: core-02
+        interface: Ethernet0/3
+        address: 10.10.102.1/24
+      - device: client-02
+        interface: eth1
+        address: 10.10.102.10/24
+  - endpoints:
+      - device: isp-a
+        interface: Ethernet0/2
+        address: 10.10.200.1/24
+      - device: remote-server
+        interface: eth1
+        address: 10.10.200.10/24
