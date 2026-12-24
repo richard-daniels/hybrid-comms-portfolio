@@ -10,7 +10,7 @@ IT | Network & Systems Integration Engineer | SATCOM | Secure Communications | R
 
 ## 60-second engineering overview
 
-This independent portfolio demonstrates network architecture, resilient IP transport, systems integration, automation and verification. Start with the [employer-facing portfolio](https://richard-daniels.github.io/hybrid-comms-portfolio/#case-studies) or the [14-page engineering brief (PDF)](docs/hybrid-comms-employer-brief.pdf).
+This independent portfolio demonstrates network architecture, resilient IP transport, systems integration, automation and verification. Start with the [employer-facing portfolio](https://richard-daniels.github.io/hybrid-comms-portfolio/#case-studies) or the [15-page engineering brief (PDF)](docs/hybrid-comms-employer-brief.pdf).
 
 | Featured engineering case study | Demonstrated result |
 | --- | --- |
@@ -27,7 +27,7 @@ December 24 LabPractise BYO baseline: ten nodes and ten data links, 9/9 Ansible 
 
 [Architecture, IP plan and exercised playbooks](labs/labpractise-bgp-resilience/README.md) · [Validation evidence](labs/labpractise-bgp-resilience/validation-2026-12-24.md) · [Device access, backup and reconstruction](labs/labpractise-bgp-resilience/recovery-runbook.md).
 
-The independently exercised CML and Arista Codespaces projects and their 14-slide presentation baselines remain unchanged.
+The independently exercised CML and Arista Codespaces baselines remain unchanged; original engineering brief slides 1–14 are preserved, and slide 15 adds the LabPractise diagram and evidence.
 
 ## December 2026 — Arista cEOS EVPN/MLAG Codespaces Lab
 
@@ -45,7 +45,7 @@ CloudVision is planned for Arista-hosted lab exercises only, not the independent
 
 ## Standalone network lab baselines
 
-The 14-slide public employer brief covers the hybrid communications platform. Slide 13 integrates the operational network, Cisco CML dual-WAN baseline, and Arista cEOS EVPN/MLAG fabric as separate validation environments in a notional architecture. Slide 14 presents the December 21 control-plane and lifecycle closeout, with December 20 diagnostic loopback evidence retained separately. The full December 21 closeout is linked above. The following standalone PowerPoints use a common dark-navy, teal and Calibri design, and each includes a notional architecture diagram.
+The 15-slide public employer brief covers the hybrid communications platform. Slide 13 integrates the operational network, Cisco CML dual-WAN baseline, and Arista cEOS EVPN/MLAG fabric as separate validation environments in a notional architecture. Slide 14 presents the December 21 control-plane and lifecycle closeout, with December 20 diagnostic loopback evidence retained separately. Slide 15 adds the independent LabPractise multi-vendor BGP/OSPF and Ansible architecture, with December 24 validation and limitations. The full December 21 closeout is linked above. The following standalone PowerPoints use a common dark-navy, teal and Calibri design, and each includes a notional architecture diagram.
 
 - [Arista cEOS EVPN/MLAG lab baseline (8 slides)](docs/Arista_cEOS_Lab_Baseline_2026-12-18.pptx) — December 18 historical baseline and December 21 control-plane/lifecycle closeout, with December 20 diagnostic loopback evidence retained.
 - [Cisco CML dual-WAN lab baseline v2.1 (7 slides)](docs/Cisco_CML_Dual_WAN_Lab_Baseline_v2.1_2026-12-18.pptx) — OSPF primary/backup path selection, observed interruption and portable recovery.
@@ -121,13 +121,13 @@ The diagrams and measurements below represent earlier historical baselines unles
 
 The April 2026 figures are historical observations without a linked configuration revision or test-run record. The failover worksheet lists the measurements needed to reproduce them.
 
-[Download the employer-facing engineering brief (PowerPoint)](docs/hybrid-comms-employer-brief.pptx) · [14-page PDF viewing copy](docs/hybrid-comms-employer-brief.pdf) for the logical diagram, reference BOM, and reported failover observation.
+[Download the employer-facing engineering brief (PowerPoint)](docs/hybrid-comms-employer-brief.pptx) · [15-page PDF viewing copy](docs/hybrid-comms-employer-brief.pdf) for the logical diagram, reference BOM, and reported failover observation.
 
 [Technical architecture and ADS-B operations](https://richard-daniels.github.io/hybrid-comms-portfolio/technical-reference.html) documents the voice and telemetry paths, example segmentation, and Ansible, Linux/RHEL, and Unix skills.
 
 The lab uses the Ubiquiti UniFi Network GUI and WLAN controller for routing, switching, wireless APs, VLANs, and WAN failover. The [failover worksheet](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover) defines the timing and evidence for each check.
 
-The fourteen-slide public engineering brief covers the component overview, routing, reference equipment, automation, ADS-B telemetry, network topology, and equipment inventory. Slide-by-slide references should be verified against the current presentation before being published.
+The fifteen-slide public engineering brief covers the component overview, routing, reference equipment, automation, ADS-B telemetry, network topology, and equipment inventory. Slide-by-slide references should be verified against the current presentation before being published.
 
 ## Asset credits
 
@@ -136,8 +136,9 @@ The fourteen-slide public engineering brief covers the component overview, routi
 
 - [Arista cEOS EVPN/MLAG notional architecture](docs/assets/arista-ceos-notional-architecture.png) — slide 2 of the approved Arista lab presentation.
 - [Cisco CML enterprise dual-WAN notional architecture](docs/assets/cisco-cml-notional-architecture.png) — slide 2 of the approved Cisco CML lab presentation.
+- [LabPractise multi-vendor BGP resilience notional architecture](docs/assets/labpractise-bgp-notional-architecture.png) — engineering brief slide 15. Original architecture by Rich Daniels; LabPractise is the emulation platform. Cisco, Arista and Ansible are technology identifiers, not endorsements.
 
-The first two graphics are public adaptations of the detailed private topology and inventory slides. The lab graphics are direct renders of the standalone baseline presentation diagrams.
+The first two graphics are public adaptations of the detailed private topology and inventory slides. Cisco and Arista lab graphics are renders of their standalone baseline diagrams; LabPractise is rendered from slide 15 of the updated engineering brief.
 
 The public homepage displays the updated high-legibility portfolio banner. Earlier banner versions used Simple Icons and Lucide Terminal. The associated [third-party notices](docs/third-party-notices.txt) are retained. The [April 2026 system overview](docs/assets/system_overview.png) shows the overall architecture. The [routing diagram](docs/assets/architecture.png) adds the verified access boundaries.
 
@@ -150,4 +151,4 @@ This portfolio documents personal projects developed independently of federal em
 
 ## December 2026 presentation reconciliation
 
-The replacement fourteen-slide brief and role-level graphics describe the distributed voice and multimedia baseline. Historical test records remain historical; production template reconciliation and recovery validation remain deferred.
+The replacement fifteen-slide brief and role-level graphics describe the distributed voice and multimedia baseline. Historical test records remain historical; production template reconciliation and recovery validation remain deferred.

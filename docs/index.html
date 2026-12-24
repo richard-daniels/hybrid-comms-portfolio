@@ -34,7 +34,7 @@
         <div>
           <h2>Independent network &amp; systems engineering</h2>
           <p>Hands-on projects in enterprise routing, resilient IP transport, network automation, amateur radio, digital voice and telecommunications integration.</p>
-          <p class="hero-links"><a href="#case-studies">Explore engineering case studies</a> · <a href="hybrid-comms-employer-brief.pdf">14-page engineering brief (PDF)</a></p>
+          <p class="hero-links"><a href="#case-studies">Explore engineering case studies</a> · <a href="hybrid-comms-employer-brief.pdf">15-page engineering brief (PDF)</a></p>
         </div>
       </div>
     </section>
@@ -84,6 +84,7 @@
           <p class="case-limit">Initial outage tests lost all probes; the 180-second BGP hold timer was observed, not an exact measured outage.</p>
           <div class="case-links">
             <a href="case-study.html#multivendor-bgp">Design &amp; validation summary</a>
+            <a href="assets/labpractise-bgp-notional-architecture.png">Notional architecture</a>
             <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/labpractise-bgp-resilience/README.md">Topology, playbooks &amp; recovery</a>
           </div>
         </article>
@@ -106,7 +107,7 @@
         <h2 id="project-title">Global Hybrid Communications Platform</h2>
         <p>An independent engineering testbed and reference design for amateur radio linking and SIP telephony, with satellite as the backup WAN and cloud service integration.</p>
         <a class="button" href="case-study.html#architecture">Logical network architecture</a>
-        <p class="project-link"><a href="hybrid-comms-employer-brief.pptx">Download the 14-slide employer brief (PowerPoint)</a> · <a href="hybrid-comms-employer-brief.pdf">View all 14 pages (PDF)</a></p>
+        <p class="project-link"><a href="hybrid-comms-employer-brief.pptx">Download the 15-slide employer brief (PowerPoint)</a> · <a href="hybrid-comms-employer-brief.pdf">View All 15 pages (PDF)</a></p>
         <p class="project-link"><a href="case-study.html#bom">Reference bill of materials</a> · <a href="lab-artifacts.html#failover">Satellite failover test</a> · <a href="lab-artifacts.html#codeplug">Codeplug field map</a> · <a href="lab-artifacts.html#examples">Runnable lab examples</a></p>
         <p class="project-link"><a href="https://github.com/richard-daniels/hybrid-comms-portfolio#readme">Read the project README</a></p>
       </div>
@@ -150,6 +151,10 @@
       <figure aria-labelledby="cml-notional-caption">
         <a href="assets/cisco-cml-notional-architecture.png" aria-label="Open full-size Cisco dual-WAN lab with HQ and remote clients, switches and firewalls, edge routers, ISP-A primary and ISP-B backup"><img src="assets/cisco-cml-notional-architecture.png" width="1280" height="720" loading="lazy" alt="Cisco dual-WAN lab with HQ and remote clients, switches and firewalls, edge routers, ISP-A primary and ISP-B backup"></a>
         <figcaption id="cml-notional-caption"><strong>Cisco CML enterprise dual-WAN notional architecture — HQ/remote sites and OSPF primary/backup paths.</strong> Validated isolated lab baseline. <a href="Cisco_CML_Dual_WAN_Lab_Baseline_v2.1_2026-12-18.pptx">Baseline PowerPoint</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/cml/dual-wan/v2.1">Configuration templates and portable YAML</a>.</figcaption>
+      </figure>
+      <figure aria-labelledby="labpractise-notional-caption">
+        <a href="assets/labpractise-bgp-notional-architecture.png"><img src="assets/labpractise-bgp-notional-architecture.png" width="1280" height="720" loading="lazy" alt="LabPractise topology: two Cisco providers, two Arista edges, Cisco cores, Linux endpoints and management-only Ansible"></a>
+        <figcaption id="labpractise-notional-caption"><strong>LabPractise multi-vendor BGP resilience — 10 nodes and 10 data links.</strong> December 24: 4/4 OSPF FULL, 4/4 BGP established, 9/9 Ansible management checks, 20/20 normal ICMP replies, 0/10 initial outage, 10/10 converged backup and 10/10 restored primary. Exact interruption duration and offline restore remain unverified. Independent architecture by Rich Daniels; LabPractise is the emulation platform. <a href="hybrid-comms-employer-brief.pptx">Engineering brief slide 15</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/labpractise-bgp-resilience">Topology, configurations and playbooks</a>.</figcaption>
       </figure>
     </section>
     <section class="project" id="network-lab-baselines">

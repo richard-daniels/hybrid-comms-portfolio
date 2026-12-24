@@ -24,7 +24,7 @@
       <p>A reference design for amateur radio linking, SIP telephony, SDR reception, and satellite WAN backup.</p>
       <p><a href="technical-reference.html">Technical architecture reference with example IP ranges and ADS-B operations</a></p>
       <p><strong>My role:</strong> I designed and integrated the independent testbed and its amateur radio links, SIP phone routes, SDR reception, and backup WAN.</p>
-      <p><a href="hybrid-comms-employer-brief.pptx">Download the fourteen-slide employer brief (PowerPoint)</a></p>
+      <p><a href="hybrid-comms-employer-brief.pptx">Download the fifteen-slide employer brief (PowerPoint)</a></p>
       <p><a href="assets/public-network-topology.png?v=20261214c">View the detailed original-style network topology with LON, TOR and TYO</a>.</p>
       <ul>
         <li><strong>Separate traffic by role.</strong> Isolate management, voice and RF services, telemetry, and guest access so each boundary can be tested on its own.</li>
@@ -51,6 +51,7 @@
     <section class="project" id="multivendor-bgp" aria-labelledby="bgp-title">
       <h2 id="bgp-title">Multi-vendor BGP resilience and network automation</h2>
       <p>December 24, 2026 · Independent LabPractise BYO lab. Four Cisco IOS routers, two Arista EOS edges, three Linux nodes and a management-only Ansible controller. Operator-run Ansible deployment and read-only MCP verification were separate responsibilities.</p>
+      <figure><a href="assets/labpractise-bgp-notional-architecture.png"><img src="assets/labpractise-bgp-notional-architecture.png" width="1280" height="720" loading="lazy" alt="LabPractise notional BGP architecture"></a><figcaption>Independent LabPractise notional architecture, engineering brief slide 15.</figcaption></figure>
       <ul>
         <li><strong>Routing:</strong> four FULL OSPF adjacency pairs, four established BGP sessions, controlled prefix lists, selective BGP-to-OSPF redistribution and local preference 200 / 100.</li>
         <li><strong>Baseline:</strong> 9/9 Ansible management checks and four ICMP tests with 20/20 replies.</li>
