@@ -14,7 +14,7 @@
   <header class="bar">
     <nav class="shell" aria-label="Main navigation">
       <a class="brand" href="./"><span>RD</span> Engineering Portfolio</a>
-      <div class="nav-links"><a href="#architecture">Architecture</a><a href="#multi-region-ipv6">IPv6 transport</a><a href="#bom">Equipment</a><a href="#validation">Validation</a></div>
+      <div class="nav-links"><a href="#architecture">Architecture</a><a href="#multivendor-bgp">BGP resilience</a><a href="#multi-region-ipv6">IPv6 transport</a><a href="#bom">Equipment</a><a href="#validation">Validation</a></div>
     </nav>
   </header>
   <main class="shell" id="main">
@@ -47,6 +47,17 @@
         <li><strong>Operations:</strong> Git, Ansible, configuration review, security registers and change-controlled deployment.</li>
       </ul>
       <p>Operator-reported lab regression checks passed for the approved voice, conferencing and external video paths. Automated configuration reconciliation and disaster-recovery validation remain pending. See the <a href="lab-artifacts.html#december-validation">December validation summary</a>.</p>
+    </section>
+    <section class="project" id="multivendor-bgp" aria-labelledby="bgp-title">
+      <h2 id="bgp-title">Multi-vendor BGP resilience and network automation</h2>
+      <p>December 24, 2026 · Independent LabPractise BYO lab. Four Cisco IOS routers, two Arista EOS edges, three Linux nodes and a management-only Ansible controller. Operator-run Ansible deployment and read-only MCP verification were separate responsibilities.</p>
+      <ul>
+        <li><strong>Routing:</strong> four FULL OSPF adjacency pairs, four established BGP sessions, controlled prefix lists, selective BGP-to-OSPF redistribution and local preference 200 / 100.</li>
+        <li><strong>Baseline:</strong> 9/9 Ansible management checks and four ICMP tests with 20/20 replies.</li>
+        <li><strong>Failure and recovery:</strong> initial outage 0/10 replies; after backup convergence 10/10; after primary restoration 10/10 and primary route preference restored.</li>
+        <li><strong>Finding:</strong> negotiated 180-second BGP hold timer; exact service interruption duration was not continuously measured. Total ISP-A failure, BFD, impairment and full rebuild not tested.</li>
+      </ul>
+      <p><a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/labpractise-bgp-resilience/README.md">Architecture diagram, IP plan and configuration templates</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/labpractise-bgp-resilience/validation-2026-12-24.md">Recorded test results</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/labpractise-bgp-resilience/recovery-runbook.md">Device access and recovery</a> · <a href="./#case-studies">Return to featured case studies</a></p>
     </section>
     <section class="project" id="multi-region-ipv6" aria-labelledby="ipv6-title">
       <h2 id="ipv6-title">Multi-region IPv6 transport and reboot recovery</h2>
