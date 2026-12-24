@@ -1,0 +1,64 @@
+---
+- name: Integrate external BGP route into OSPF
+  hosts: eos
+  gather_facts: false
+  tasks:
+    - name: Permit only remote server prefix
+      arista.eos.eos_config:
+        parents: route-map BGP-TO-OSPF permit 10
+        lines:
+          - match ip address prefix-list REMOTE
+
+    - name: Configure selective redistribution
+      arista.eos.eos_config:
+        parents: router ospf 100
+        lines:
+          - redistribute bgp route-map BGP-TO-OSPF
+
+- name: Configure Linux test endpoints
+  hosts: linux
+  gather_facts: false
+  become: true
+  vars:
+    endpoints:
+      client-01:
+        address: 10.10.101.10/24
+        gateway: 10.10.101.1
+      client-02:
+        address: 10.10.102.10/24
+        gateway: 10.10.102.1
+      remote-server:
+        address: 10.10.200.10/24
+        gateway: 10.10.200.1
+
+  tasks:
+    - name: Enable data interface
+      ansible.builtin.command:
+        argv:
+          - ip
+          - link
+          - set
+          - eth1
+          - up
+
+    - name: Configure endpoint IP address
+      ansible.builtin.command:
+        argv:
+          - ip
+          - address
+          - replace
+          - "{{ endpoints[inventory_hostname].address }}"
+          - dev
+          - eth1
+
+    - name: Configure lab-specific route
+      ansible.builtin.command:
+        argv:
+          - ip
+          - route
+          - replace
+          - 10.10.0.0/16
+          - via
+          - "{{ endpoints[inventory_hostname].gateway }}"
+          - dev
+          - eth1
