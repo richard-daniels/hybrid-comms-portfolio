@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Rich Daniels’ independent network and systems engineering portfolio: Cisco enterprise WAN, Arista EVPN/VXLAN, multi-region IPv6 transport, and hybrid communications integration.">
+  <meta name="description" content="Rich Daniels’ independent network and systems engineering portfolio: Cisco enterprise WAN, Arista EVPN/VXLAN, multi-region IPv6 transport, multi-vendor BGP resilience and Ansible automation, and hybrid communications integration.">
   <title>Rich Daniels | IT, Network &amp; Systems Integration</title>
   <link rel="stylesheet" href="style.css">
   <!-- Cloudflare Web Analytics -->
@@ -74,6 +74,17 @@
           <div class="case-links">
             <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/arista-evpn-mlag/validation-2026-12-21.md">Validation &amp; recovery record</a>
             <a href="Arista_cEOS_Lab_Baseline_2026-12-18.pptx">Architecture &amp; baseline PowerPoint</a>
+          </div>
+        </article>
+        <article class="case-card" aria-labelledby="case-bgp">
+          <h3 id="case-bgp">Multi-vendor BGP resilience</h3>
+          <p class="case-scope">Cisco IOS, Arista EOS, Ansible and MCP-assisted verification.</p>
+          <div class="case-result"><strong>4/4</strong><span>unique BGP sessions established</span></div>
+          <p>Ten-node LabPractise topology, four FULL OSPF adjacencies, 9/9 Ansible management checks and 20/20 normal ICMP replies. Backup path and failback each delivered 10/10 probes after convergence.</p>
+          <p class="case-limit">Initial outage tests lost all probes; the 180-second BGP hold timer was observed, not an exact measured outage.</p>
+          <div class="case-links">
+            <a href="case-study.html#multivendor-bgp">Design &amp; validation summary</a>
+            <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/labpractise-bgp-resilience/README.md">Topology, playbooks &amp; recovery</a>
           </div>
         </article>
         <article class="case-card" aria-labelledby="case-ipv6">
