@@ -1,0 +1,75 @@
+---
+- name: Configure Cisco ISP BGP
+  hosts: isp-a:isp-b
+  gather_facts: false
+  vars:
+    bgp:
+      isp-a:
+        asn: 65001
+        lines:
+          - bgp router-id 10.255.1.1
+          - neighbor 10.10.0.2 remote-as 65002
+          - neighbor 10.10.0.6 remote-as 65010
+          - network 10.10.200.0 mask 255.255.255.0
+      isp-b:
+        asn: 65002
+        lines:
+          - bgp router-id 10.255.1.2
+          - neighbor 10.10.0.1 remote-as 65001
+          - neighbor 10.10.0.10 remote-as 65010
+  tasks:
+    - name: Apply Cisco BGP configuration
+      cisco.ios.ios_config:
+        parents: "router bgp {{ bgp[inventory_hostname].asn }}"
+        lines: "{{ bgp[inventory_hostname].lines }}"
+
+- name: Configure Arista enterprise BGP
+  hosts: eos
+  gather_facts: false
+  vars:
+    bgp:
+      edge-01:
+        router_id: 10.255.0.1
+        isp_peer: 10.10.0.5
+        isp_asn: 65001
+        internal_peer: 10.10.0.14
+        local_pref: 200
+      edge-02:
+        router_id: 10.255.0.2
+        isp_peer: 10.10.0.9
+        isp_asn: 65002
+        internal_peer: 10.10.0.13
+        local_pref: 100
+  tasks:
+    - name: Configure permitted lab prefixes
+      arista.eos.eos_config:
+        lines:
+          - ip prefix-list ENTERPRISE seq 10 permit 10.10.101.0/24
+          - ip prefix-list ENTERPRISE seq 20 permit 10.10.102.0/24
+          - ip prefix-list REMOTE seq 10 permit 10.10.200.0/24
+
+    - name: Configure inbound routing policy
+      arista.eos.eos_config:
+        parents: route-map ISP-IN permit 10
+        lines:
+          - match ip address prefix-list REMOTE
+          - "set local-preference {{ bgp[inventory_hostname].local_pref }}"
+
+    - name: Configure outbound routing policy
+      arista.eos.eos_config:
+        parents: route-map ISP-OUT permit 10
+        lines:
+          - match ip address prefix-list ENTERPRISE
+
+    - name: Apply Arista BGP configuration
+      arista.eos.eos_config:
+        parents: router bgp 65010
+        lines:
+          - "router-id {{ bgp[inventory_hostname].router_id }}"
+          - "neighbor {{ bgp[inventory_hostname].isp_peer }} remote-as {{ bgp[inventory_hostname].isp_asn }}"
+          - "neighbor {{ bgp[inventory_hostname].isp_peer }} route-map ISP-IN in"
+          - "neighbor {{ bgp[inventory_hostname].isp_peer }} route-map ISP-OUT out"
+          - "neighbor {{ bgp[inventory_hostname].internal_peer }} remote-as 65010"
+          - "neighbor {{ bgp[inventory_hostname].internal_peer }} next-hop-self"
+          - network 10.10.101.0/24
+          - network 10.10.102.0/24
