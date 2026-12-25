@@ -21,6 +21,20 @@ This independent portfolio demonstrates network architecture, resilient IP trans
 
 **Technical skills:** Cisco IOS, OSPF, VLANs, Arista EOS, BGP EVPN/VXLAN, MLAG, IPv6, policy-based routing, Ansible/AVD, BGP route policy, MCP-assisted verification, Containerlab, CML, Linux/RHEL, Unix, cloud infrastructure, satellite communications, RF, SIP/VoIP and systems integration. The project records distinguish observed test outcomes from deferred work.
 
+## Engineering evidence index
+
+Find existing engineering artifacts by project and evidence type. The records distinguish observed results from design intent, historical tests, and deferred work.
+
+| Engineering project | Architecture | Validation | Implementation & recovery | Brief |
+| --- | --- | --- | --- | --- |
+| Global hybrid communications | [System architecture](https://richard-daniels.github.io/hybrid-comms-portfolio/case-study.html#architecture) · [Topology](docs/assets/public-network-topology.png) | [Verification](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#december-validation) · [WAN evidence](https://richard-daniels.github.io/hybrid-comms-portfolio/lab-artifacts.html#failover) | [Public examples](examples/README.md) · [Technical reference](https://richard-daniels.github.io/hybrid-comms-portfolio/technical-reference.html) | [15-slide PPTX](docs/hybrid-comms-employer-brief-2026-12-24-v15.pptx) · [PDF](docs/hybrid-comms-employer-brief-2026-12-24-v15.pdf) |
+| Cisco CML dual-WAN | [Diagram](docs/assets/cisco-cml-notional-architecture.png) | [Recorded checks](labs/cml/dual-wan/v2.1/README.md#verification-checklist) | [YAML](labs/cml/dual-wan/v2.1/Cisco-Enterprise-Dual-WAN-Lab-v2.1-Portable.template.yaml) · [Templates & recovery](labs/cml/dual-wan/v2.1/README.md#local-import-and-recovery) | [7-slide PPTX](docs/Cisco_CML_Dual_WAN_Lab_Baseline_v2.1_2026-12-18.pptx) |
+| Arista cEOS EVPN/MLAG | [Diagram](docs/assets/arista-ceos-notional-architecture.png) | [Closeout](labs/arista-evpn-mlag/validation-2026-12-21.md) · [Earlier checks](labs/arista-evpn-mlag/validation-2026-12-20.md) | [EOS / AVD / topology](labs/arista-evpn-mlag/README.md#published-artifacts) · [Recovery](labs/arista-evpn-mlag/backup-and-rollback-runbook.md) | [8-slide PPTX](docs/Arista_cEOS_Lab_Baseline_2026-12-18.pptx) |
+| LabPractise multi-vendor BGP | [Diagram](docs/assets/labpractise-bgp-notional-architecture.png) | [Test results](labs/labpractise-bgp-resilience/validation-2026-12-24.md) | [Configs & playbooks](labs/labpractise-bgp-resilience/README.md) · [Recovery](labs/labpractise-bgp-resilience/recovery-runbook.md) | [7-slide PPTX](docs/LabPractise_BGP_Resilience_Lab_Baseline_2026-12-24.pptx) · [PDF](docs/LabPractise_BGP_Resilience_Lab_Baseline_2026-12-24.pdf) |
+| Multi-region IPv6 transport | [Transport design](https://richard-daniels.github.io/hybrid-comms-portfolio/case-study.html#multi-region-ipv6) | [Reboot verification](#december-2026--multi-region-ipv6-transport-validation) | Operational configs withheld | [Case study](https://richard-daniels.github.io/hybrid-comms-portfolio/case-study.html#multi-region-ipv6) |
+
+For a quick review, start with the employer brief and featured case studies above. For hands-on review, follow the implementation and recovery links. Public examples are sanitized or synthetic; operational credentials and raw backups are excluded.
+
 ## December 2026 — Multi-vendor BGP resilience and automation
 
 December 24 LabPractise BYO baseline: ten nodes and ten data links, 9/9 Ansible management checks, four FULL OSPF adjacency pairs and four established eBGP/iBGP sessions. Four normal ICMP checks yielded 20/20 replies. Both clients initially lost all probes after primary uplink shutdown; the converged backup and restored primary each delivered 10/10 replies. The negotiated BGP hold timer was 180 seconds; exact outage duration was not measured. The exercise validates converged failover and failback, not uninterrupted service or total provider failure.
@@ -47,11 +61,9 @@ CloudVision is planned for Arista-hosted lab exercises only, not the independent
 
 ## Standalone network lab baselines
 
-The 15-slide public employer brief covers the hybrid communications platform. Slide 13 integrates the operational network, Cisco CML dual-WAN baseline, and Arista cEOS EVPN/MLAG fabric as separate validation environments in a notional architecture. Slide 14 presents the December 21 control-plane and lifecycle closeout, with December 20 diagnostic loopback evidence retained separately. Slide 15 adds the independent LabPractise multi-vendor BGP/OSPF and Ansible architecture, with December 24 validation and limitations. The full December 21 closeout is linked above. The following standalone PowerPoints use a common dark-navy, teal and Calibri design, and each includes a notional architecture diagram.
+The 15-slide public employer brief covers the hybrid communications platform. Slide 13 integrates the operational network, Cisco CML dual-WAN baseline, and Arista cEOS EVPN/MLAG fabric as separate validation environments in a notional architecture. Slide 14 presents the December 21 control-plane and lifecycle closeout, with December 20 diagnostic loopback evidence retained separately. Slide 15 adds the independent LabPractise multi-vendor BGP/OSPF and Ansible architecture, with December 24 validation and limitations. The full December 21 closeout is linked above. The standalone PowerPoints use a common dark-navy, teal and Calibri design, and each includes a notional architecture diagram.
 
-- [Arista cEOS EVPN/MLAG lab baseline (8 slides)](docs/Arista_cEOS_Lab_Baseline_2026-12-18.pptx) — December 18 historical baseline and December 21 control-plane/lifecycle closeout, with December 20 diagnostic loopback evidence retained.
-- [Cisco CML dual-WAN lab baseline v2.1 (7 slides)](docs/Cisco_CML_Dual_WAN_Lab_Baseline_v2.1_2026-12-18.pptx) — OSPF primary/backup path selection, observed interruption and portable recovery.
-- [LabPractise BGP resilience baseline (7 slides)](docs/LabPractise_BGP_Resilience_Lab_Baseline_2026-12-24.pptx) · [7-page PDF](docs/LabPractise_BGP_Resilience_Lab_Baseline_2026-12-24.pdf) — multi-vendor BGP/OSPF, Ansible, failover/failback and verified offline archive recovery.
+Open the [engineering evidence index](#engineering-evidence-index) for the Cisco CML, Arista cEOS and LabPractise standalone briefs (7, 8 and 7 slides respectively), including the LabPractise PDF viewing copy.
 
 - [Cisco CML v2.1 portable YAML, ten node configuration templates and recovery procedure](labs/cml/dual-wan/v2.1/README.md) — sanitized from the exercised baseline; local credential substitution and repeat validation required.
 - [Arista cEOS configuration baseline and topology](labs/arista-evpn-mlag/README.md) — reviewed six EOS templates, full Containerlab YAML, inventory, AVD variables and playbooks; sanitized reference-only export and lifecycle runbook.
