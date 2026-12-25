@@ -8,7 +8,7 @@ Independent, isolated engineering lab; not a production network or a connection 
 
 ![Notional LabPractise architecture and validation](../../docs/assets/labpractise-bgp-notional-architecture.png)
 
-[Engineering brief, slide 15](../../docs/hybrid-comms-employer-brief.pptx) · [PDF viewing copy, page 15](../../docs/hybrid-comms-employer-brief.pdf) · [LabPractise](https://labpractise.com/) · [Ansible documentation](https://docs.ansible.com/).
+[LabPractise BGP resilience baseline (7 slides)](../../docs/LabPractise_BGP_Resilience_Lab_Baseline_2026-12-24.pptx) · [7-page PDF](../../docs/LabPractise_BGP_Resilience_Lab_Baseline_2026-12-24.pdf) · [Engineering brief, slide 15](../../docs/hybrid-comms-employer-brief-2026-12-24-v15.pptx) · [PDF viewing copy, page 15](../../docs/hybrid-comms-employer-brief-2026-12-24-v15.pdf) · [LabPractise](https://labpractise.com/) · [Ansible documentation](https://docs.ansible.com/).
 
 Ten nodes, ten data-plane links, four Cisco IOS (IOL) routers, two Arista EOS edges, three Linux endpoints, one Ansible controller. The controller has zero data ports and reaches nine managed nodes through the platform management network; MCP supplies read-only inspection and validation. The operator launches the lab and runs the playbooks.
 

@@ -10,7 +10,7 @@ IT | Network & Systems Integration Engineer | SATCOM | Secure Communications | R
 
 ## 60-second engineering overview
 
-This independent portfolio demonstrates network architecture, resilient IP transport, systems integration, automation and verification. Start with the [employer-facing portfolio](https://richard-daniels.github.io/hybrid-comms-portfolio/#case-studies) or the [15-page engineering brief (PDF)](docs/hybrid-comms-employer-brief.pdf).
+This independent portfolio demonstrates network architecture, resilient IP transport, systems integration, automation and verification. Start with the [employer-facing portfolio](https://richard-daniels.github.io/hybrid-comms-portfolio/#case-studies) or the [15-page engineering brief (PDF)](docs/hybrid-comms-employer-brief-2026-12-24-v15.pdf).
 
 | Featured engineering case study | Demonstrated result |
 | --- | --- |
@@ -51,6 +51,7 @@ The 15-slide public employer brief covers the hybrid communications platform. Sl
 
 - [Arista cEOS EVPN/MLAG lab baseline (8 slides)](docs/Arista_cEOS_Lab_Baseline_2026-12-18.pptx) — December 18 historical baseline and December 21 control-plane/lifecycle closeout, with December 20 diagnostic loopback evidence retained.
 - [Cisco CML dual-WAN lab baseline v2.1 (7 slides)](docs/Cisco_CML_Dual_WAN_Lab_Baseline_v2.1_2026-12-18.pptx) — OSPF primary/backup path selection, observed interruption and portable recovery.
+- [LabPractise BGP resilience baseline (7 slides)](docs/LabPractise_BGP_Resilience_Lab_Baseline_2026-12-24.pptx) · [7-page PDF](docs/LabPractise_BGP_Resilience_Lab_Baseline_2026-12-24.pdf) — multi-vendor BGP/OSPF, Ansible, failover/failback and verified offline archive recovery.
 
 - [Cisco CML v2.1 portable YAML, ten node configuration templates and recovery procedure](labs/cml/dual-wan/v2.1/README.md) — sanitized from the exercised baseline; local credential substitution and repeat validation required.
 - [Arista cEOS configuration baseline and topology](labs/arista-evpn-mlag/README.md) — reviewed six EOS templates, full Containerlab YAML, inventory, AVD variables and playbooks; sanitized reference-only export and lifecycle runbook.
@@ -123,7 +124,7 @@ The diagrams and measurements below represent earlier historical baselines unles
 
 The April 2026 figures are historical observations without a linked configuration revision or test-run record. The failover worksheet lists the measurements needed to reproduce them.
 
-[Download the employer-facing engineering brief (PowerPoint)](docs/hybrid-comms-employer-brief.pptx) · [15-page PDF viewing copy](docs/hybrid-comms-employer-brief.pdf) for the logical diagram, reference BOM, and reported failover observation.
+[Download the employer-facing engineering brief (PowerPoint)](docs/hybrid-comms-employer-brief-2026-12-24-v15.pptx) · [15-page PDF viewing copy](docs/hybrid-comms-employer-brief-2026-12-24-v15.pdf) for the logical diagram, reference BOM, and reported failover observation.
 
 [Technical architecture and ADS-B operations](https://richard-daniels.github.io/hybrid-comms-portfolio/technical-reference.html) documents the voice and telemetry paths, example segmentation, and Ansible, Linux/RHEL, and Unix skills.
 
@@ -139,6 +140,7 @@ The fifteen-slide public engineering brief covers the component overview, routin
 - [Arista cEOS EVPN/MLAG notional architecture](docs/assets/arista-ceos-notional-architecture.png) — slide 2 of the approved Arista lab presentation.
 - [Cisco CML enterprise dual-WAN notional architecture](docs/assets/cisco-cml-notional-architecture.png) — slide 2 of the approved Cisco CML lab presentation.
 - [LabPractise multi-vendor BGP resilience notional architecture](docs/assets/labpractise-bgp-notional-architecture.png) — engineering brief slide 15. Original architecture by Rich Daniels; LabPractise is the emulation platform. Cisco, Arista and Ansible are technology identifiers, not endorsements.
+- [LabPractise BGP resilience baseline (7 slides)](docs/LabPractise_BGP_Resilience_Lab_Baseline_2026-12-24.pptx) · [7-page PDF](docs/LabPractise_BGP_Resilience_Lab_Baseline_2026-12-24.pdf) — standalone brief by Rich Daniels, based on December 24 independent lab evidence.
 
 The first two graphics are public adaptations of the detailed private topology and inventory slides. Cisco and Arista lab graphics are renders of their standalone baseline diagrams; LabPractise is rendered from slide 15 of the updated engineering brief.
 
