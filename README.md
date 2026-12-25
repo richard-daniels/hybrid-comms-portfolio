@@ -140,11 +140,10 @@ The fifteen-slide public engineering brief covers the component overview, routin
 - [Arista cEOS EVPN/MLAG notional architecture](docs/assets/arista-ceos-notional-architecture.png) — slide 2 of the approved Arista lab presentation.
 - [Cisco CML enterprise dual-WAN notional architecture](docs/assets/cisco-cml-notional-architecture.png) — slide 2 of the approved Cisco CML lab presentation.
 - [LabPractise multi-vendor BGP resilience notional architecture](docs/assets/labpractise-bgp-notional-architecture.png) — engineering brief slide 15. Original architecture by Rich Daniels; LabPractise is the emulation platform. Cisco, Arista and Ansible are technology identifiers, not endorsements.
-- [LabPractise BGP resilience baseline (7 slides)](docs/LabPractise_BGP_Resilience_Lab_Baseline_2026-12-24.pptx) · [7-page PDF](docs/LabPractise_BGP_Resilience_Lab_Baseline_2026-12-24.pdf) — standalone brief by Rich Daniels, based on December 24 independent lab evidence.
 
 The first two graphics are public adaptations of the detailed private topology and inventory slides. Cisco and Arista lab graphics are renders of their standalone baseline diagrams; LabPractise is rendered from slide 15 of the updated engineering brief.
 
-The public homepage displays the updated high-legibility portfolio banner. Earlier banner versions used Simple Icons and Lucide Terminal. The associated [third-party notices](docs/third-party-notices.txt) are retained. The [April 2026 system overview](docs/assets/system_overview.png) shows the overall architecture. The [routing diagram](docs/assets/architecture.png) adds the verified access boundaries.
+The public homepage displays the high-legibility portfolio banner. Earlier banner versions used Simple Icons and Lucide Terminal; the associated [third-party notices](docs/third-party-notices.txt) are retained. The canonical [system architecture and routing diagram](docs/assets/architecture.png) shows the overall system and its access boundaries. Historical measurements remain in the validation records.
 
 This portfolio documents personal projects developed independently of federal employment. It does not imply employer or government endorsement.
 

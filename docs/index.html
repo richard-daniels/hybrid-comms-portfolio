@@ -49,7 +49,7 @@
         <div><dt>Systems engineering</dt><dd>Technical baselines, configuration management, verification, change control, backup and recovery.</dd></div>
         <div><dt>Communications integration</dt><dd>SATCOM, RF and wireless, SIP/VoIP, unified communications, SDR and IoT.</dd></div>
       </dl>
-      <p class="overview-links"><a href="hybrid-comms-employer-brief-2026-12-24-v15.pdf">View the employer brief (PDF)</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio#readme">Explore the public GitHub repository</a></p>
+      <p class="overview-links"><a href="https://github.com/richard-daniels/hybrid-comms-portfolio#readme">Explore the public GitHub repository</a></p>
     </section>
     <section id="case-studies" aria-labelledby="case-studies-title">
       <h2 id="case-studies-title">Featured engineering case studies</h2>
@@ -159,10 +159,10 @@
     </section>
     <section class="project" id="network-lab-baselines">
       <h2>Standalone network lab baselines</h2>
-      <p>Independent virtual networking labs with notional architecture diagrams and evidence-based results.</p>
-      <ul><li><a href="Arista_cEOS_Lab_Baseline_2026-12-18.pptx">Arista cEOS EVPN/MLAG baseline (8-slide PowerPoint)</a> — December 21 control-plane and lifecycle closeout: 10 IPv4 BGP sessions, eight EVPN sessions and both MLAG domains established; attached hosts remain untested. <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/arista-evpn-mlag/validation-2026-12-21.md">Latest validation record</a>.</li><li><a href="Cisco_CML_Dual_WAN_Lab_Baseline_v2.1_2026-12-18.pptx">Cisco CML dual-WAN v2.1 baseline (7-slide PowerPoint)</a> — validated primary/backup routing and portable lab recovery.</li><li><a href="LabPractise_BGP_Resilience_Lab_Baseline_2026-12-24.pptx">LabPractise baseline (7-slide PowerPoint)</a> · <a href="LabPractise_BGP_Resilience_Lab_Baseline_2026-12-24.pdf">7-page PDF</a></li></ul>
+      <p>Browse the <a href="lab-artifacts.html#network-lab-baselines">complete presentation and configuration library</a> for Cisco CML, Arista cEOS and LabPractise.</p>
       <h3>Configuration templates and topology files</h3>
       <ul>
+        <li><strong>LabPractise multi-vendor BGP:</strong> <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/labpractise-bgp-resilience">topology, six sanitized CLI templates, four exercised Ansible playbooks and recovery instructions</a>. Offline file recovery verified; device reconstruction remains untested.</li>
         <li><strong>Cisco CML dual-WAN v2.1:</strong> <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/cml/dual-wan/v2.1">ten device templates and recovery instructions</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/cml/dual-wan/v2.1/Cisco-Enterprise-Dual-WAN-Lab-v2.1-Portable.template.yaml">portable CML YAML</a>. Sanitized from the independently tested baseline; local credential substitution and repeat validation required.</li>
         <li><strong>Arista cEOS EVPN/MLAG:</strong> <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/tree/main/labs/arista-evpn-mlag">reviewed EOS templates, inventory, AVD variables and playbooks</a> · <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/arista-evpn-mlag/baseline-2026-12-18/fabric.clab.yml">Containerlab topology YAML</a>. Six nodes and twelve links match the recorded topology. Sanitized configuration reference only; not deployable as-is. <a href="https://github.com/richard-daniels/hybrid-comms-portfolio/blob/main/labs/arista-evpn-mlag/validation-2026-12-21.md">Lifecycle procedure and results</a>.</li>
       </ul>
