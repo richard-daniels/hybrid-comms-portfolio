@@ -36,7 +36,7 @@ sha256sum backups/*.cfg > backups/SHA256SUMS
 
 Confirm all six expected names. Raw files may contain credentials and management configuration. Keep them encrypted in an approved private store, inspect/redact before any Git commit, and verify the checksums after copying. Do not publish the generated inventory, account secrets, or actual management addresses. If a later playbook fails, identify the failed task, inspect current state, undo only the affected configuration or replay the known-good lab playbooks after checking inventory; never blindly overwrite management configuration with a stale full backup.
 
-LabPractise retains the topology while subscribed but deletes it when the paid period expires after cancellation. The provider has no native export/restore at this baseline. The six backups were confirmed on the host only; retrieve them using an approved platform-supported method before cancellation if needed. The repository preserves the exercised playbooks, port/address plan and sanitized snippets for reconstruction, not a verified raw backup export. Stop the lab when finished; set credits to zero only after preserving any unique files needed offline. A full offline restore, restart persistence regression and raw backup checksums were not independently verified.
+LabPractise retains the topology while subscribed but deletes it when the paid period expires after cancellation. The provider has no native export/restore at this baseline. The operator verified an encrypted offline backup of all six files on December 24. The repository preserves the exercised playbooks, port/address plan and sanitized snippets for reconstruction; the raw archive is retained separately. Stop the lab when finished; set credits to zero only after preserving any unique files needed offline. Offline file recovery passed 6/6 checksums. Full device reconstruction and restart persistence regression remain untested.
 
 ## Subscription renewal and offline retention
 
@@ -53,9 +53,13 @@ sha256sum isp-a.cfg isp-b.cfg edge-01.cfg edge-02.cfg core-01.cfg core-02.cfg > 
 sha256sum -c SHA256SUMS
 ```
 
-Request a supported secure transfer method from LabPractise if the console does not offer one. Store raw files encrypted offline in an owner-controlled location; never upload them or the credential-bearing inventory unencrypted, even to a private repository. Prefer a freshly generated inventory for reconstruction. Verify the same six checksums on the offline copy and test reconstruction in an authorized isolated topology before claiming successful recovery. Offline export, raw checksum comparison and full restore remain unverified.
+Request a supported secure transfer method from LabPractise if the console does not offer one. Store raw files encrypted offline in an owner-controlled location; never upload them or the credential-bearing inventory unencrypted, even to a private repository. Prefer a freshly generated inventory for reconstruction. Verify the same six checksums on the offline copy and test reconstruction in an authorized isolated topology before claiming successful recovery. Offline export and all six recovered configuration checksums passed on December 24. Full device reconstruction remains unverified.
 
 ## References
 
 - [LabPractise](https://labpractise.com/) — BYO Lab and support; retention, renewal and export limitations based on provider correspondence.
 - [Ansible documentation](https://docs.ansible.com/) — network automation, inventory and secure secret handling.
+
+## Verified offline recovery procedure
+
+On the lab controller, create a restricted temporary directory, package only the six configurations and SHA256SUMS, encrypt with Ansible Vault, then decrypt to a temporary file and compare with the original archive. Record the encrypted archive SHA-256. Download the encrypted file to an independent workstation and verify its SHA-256 before storing it. On the workstation, use a private temporary directory with mode 700, decrypt to a tar.gz file, extract the six configurations and manifest, and run `shasum -a 256 -c SHA256SUMS`. Remove temporary plaintext files at exit. Keep only the encrypted archive in the permanent backup directory. Do not upload it or its password to GitHub. The acceptance record is in [December 24 validation](validation-2026-12-24.md). Full operational reconstruction should occur only in a separate authorized topology; validate inventory, links, OSPF, BGP and client reachability before claiming successful device recovery.

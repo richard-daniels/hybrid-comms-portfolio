@@ -65,7 +65,7 @@ OSPF process 100, area 0; passive client interfaces; four internal point-to-poin
 - [Phase 5: save and back up](ansible/phase5-backup.yml)
 - [Configuration snippets](configs/) derived from the deployed playbooks; not complete device configuration backups.
 
-The four Ansible playbooks were read back from the actual automation host. The repository omits platform-generated management IPs, credential-bearing inventory and full running/backup configurations. Six backup files were confirmed on the lab host, but their contents, offline export and restore have not been independently verified. Linux runtime addressing is recreated by Phase 3. Rebuild from the templates requires a fresh generated inventory and repeat verification.
+The four Ansible playbooks were read back from the actual automation host. The repository omits platform-generated management IPs, credential-bearing inventory and full running/backup configurations. December 24 offline recovery: the operator encrypted the six original configuration backups with Ansible Vault AES-256, verified the archive on the lab controller, downloaded the encrypted archive to an independent macOS workstation and matched its SHA-256 checksum. Decryption and extraction succeeded, and all six recovered configuration hashes matched the original manifest. Device-level restoration into a new topology remains untested. Linux runtime addressing is recreated by Phase 3. Rebuild from the templates requires a fresh generated inventory and repeat verification.
 
 ## Limits and next work
 

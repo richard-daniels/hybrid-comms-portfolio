@@ -48,3 +48,16 @@ Normal traceroute returned ISP-A 10.10.0.5 and destination, with the first two h
 ## Engineering finding
 
 EDGE-01 reported keepalive 60 seconds and negotiated hold time 180 seconds, with 13 seconds remaining at one inspection before eventual withdrawal. Remote carrier did not immediately tear down its BGP peering when ISP-A administratively shut the test link. Initial traffic was blackholed, then recovered through ISP-B. Do not infer an exact 180-second outage. The measured data supports converged resilience, not hitless failover. Future controlled tests can use timestamped continuous probes, shorter negotiated timers or BFD, and link delay/loss. No such enhanced test or total ISP-A failure test was performed.
+
+## Offline configuration file recovery — December 24, 2026
+
+| Acceptance check | Result |
+| --- | --- |
+| Source SHA-256 manifest | 6/6 matched on LabPractise automation host |
+| Ansible Vault AES-256 archive | Encryption and decryption passed; decrypted archive matched source bytes |
+| Offline export | Encrypted archive SHA-256 matched on independent macOS workstation |
+| Offline decryption and extraction | Passed |
+| Recovered configurations | core-01, core-02, edge-01, edge-02, isp-a and isp-b all passed SHA-256 checks |
+| Operational device reconstruction | Not tested |
+
+Evidence: operator-provided LabPractise and macOS terminal results, including the final `OFFLINE RECOVERY PASSED` output. Initial password and clipboard-transfer attempts did not pass; the second encrypted archive was verified on the source and downloaded as a checksum-matched file before successful offline recovery. No raw configuration, generated inventory, archive contents, or passwords are included in the repository. Temporary plaintext recovery files were created in a restricted directory and removed by the test script; permanent storage retains only the encrypted archive. Operational KO6NIS Ansible, LabPractise management and independent workstation recovery remain separate. This validates file recovery, not configuration application, full device restoration, restart persistence, or a rebuilt fabric.

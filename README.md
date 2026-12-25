@@ -25,6 +25,8 @@ This independent portfolio demonstrates network architecture, resilient IP trans
 
 December 24 LabPractise BYO baseline: ten nodes and ten data links, 9/9 Ansible management checks, four FULL OSPF adjacency pairs and four established eBGP/iBGP sessions. Four normal ICMP checks yielded 20/20 replies. Both clients initially lost all probes after primary uplink shutdown; the converged backup and restored primary each delivered 10/10 replies. The negotiated BGP hold timer was 180 seconds; exact outage duration was not measured. The exercise validates converged failover and failback, not uninterrupted service or total provider failure.
 
+December 24 offline recovery: the operator encrypted the six original configuration backups with Ansible Vault AES-256, verified the archive on the lab controller, downloaded the encrypted archive to an independent macOS workstation and matched its SHA-256 checksum. Decryption and extraction succeeded, and all six recovered configuration hashes matched the original manifest. Device-level restoration into a new topology remains untested.
+
 [Architecture, IP plan and exercised playbooks](labs/labpractise-bgp-resilience/README.md) · [Validation evidence](labs/labpractise-bgp-resilience/validation-2026-12-24.md) · [Device access, backup and reconstruction](labs/labpractise-bgp-resilience/recovery-runbook.md).
 
 The independently exercised CML and Arista Codespaces baselines remain unchanged; original engineering brief slides 1–14 are preserved, and slide 15 adds the LabPractise diagram and evidence.
